@@ -1,3 +1,5 @@
+Imona Metadata Rest API can be used to query metadata of business apps.
+
 ## Authentication method  
 Basic authentication is used. Provide your username & password in each request.  
 
