@@ -7,13 +7,30 @@ Basic authentication is used. Provide your username & password in each request.
 
 **Service URL:** /rest/businessApp  
 **Method:** GET  
-**Description:** Retrieves short names of all business apps as a List.  
+**Description:** Retrieves all business apps as a List.  
 **Sample response:**  
 
     [
-	    "sampler",
-	    "access"
-    ]  
+        {
+            shortName=deneme, 
+            description=Deneme, 
+            creationDate=1386746469000, 
+            version=2, 
+            appVersion=0, 
+            numberOfLanguagesSupported=1, 
+            mainLanguage=English, 
+            active=true, 
+            downloadedFromMarketplace=false, 
+            installedViaUpload=false, 
+            accessOnPremiseDb=false, 
+            name=deneme,          -----> Caption for the app
+            metadataVersion=3,    -----> Metadata Version of the app
+            supportedLanguages=[English]
+        }, 
+        {
+          ...
+        }
+    ] 
 
 
 **Service URL:** GET - /rest/entity/{**appShortName**}  
