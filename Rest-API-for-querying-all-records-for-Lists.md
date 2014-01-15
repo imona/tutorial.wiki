@@ -1,3 +1,14 @@
+## Authentication method  
+Basic authentication is used. Provide your username & password in each request.  
+
+## Services  
+### Insertion Service
+**Service URL:** /rest/lists?app={appShortName}
+**Method:** GET
+**Description:** Retrieves the records that correspond to each List. The response holds a list of records for each List type.  
+  
+Example response:  
+  
     {
     	items_cg_3: [
     		{
