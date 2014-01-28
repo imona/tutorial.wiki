@@ -29,6 +29,7 @@ The request body contains the bean, which needs to implement the `ImonaBean` int
     public void setLongitude(Float longitude);  
 
 These fields are not required to be filled as the request is being made. Some of them (id, imona_version and hostts) will be filled by the platform if they're missing, sent back in its reponse.  
+  
 If a record that already exists is to be updated, id and imona_version properties need to be filled.    
   
 
