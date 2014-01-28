@@ -14,4 +14,10 @@ In order to check if a certain item is selected, `key` of a ListItem can be used
   
 For List typed fields that are rendered as twin column select or checkbox group, usage  is as follows:  
   
-    getComponent("list_field_3").selectByKey(["item1", "item2"]);
+    getComponent("list_field_3").selectByKey(["item1", "item2"]);  
+  
+Caption of a List item can be retrieved by invoking `captionForListItem` method:
+  
+    captionForListItem(getComponent("city_field").value);  
+  
+
