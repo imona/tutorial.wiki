@@ -63,7 +63,7 @@ Response example:
 	]  
   
 ----------
-### Get Count Service
+### Fetch Image Service
   
 **Service URL:** /rest/images/{appShortName}/{entityName}/{termName}?id={id}  
 **Method:** GET  
