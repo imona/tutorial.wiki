@@ -61,3 +61,12 @@ Response example:
 		{"imona_version":0,"age":0,"name":"dsfjegerfgfdhdh","surname":null,"hostts":1387889141000,"userid":"imona1@imona1.com","wsid":"127.0.0.1","apprvd":true,"latitude":-1.0,"longitude":-1.0,"id":21},
 		{"imona_version":0,"age":0,"name":"erjhertgdfgdfh","surname":null,"hostts":1387889143000,"userid":"imona1@imona1.com","wsid":"127.0.0.1","apprvd":true,"latitude":-1.0,"longitude":-1.0,"id":22}
 	]  
+  
+----------
+### Get Count Service
+  
+**Service URL:** /rest/images/{appShortName}/{entityName}/{termName}?id={id}  
+**Method:** GET  
+**Description:** Returns the image that is contained in the specified term of the specified entity for the record with id provided as the query parameter. A JSON object with a single property named `bytes` is returned, which holds the image data as a byte array in it.  
+  
+
