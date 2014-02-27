@@ -25,20 +25,17 @@ Basic authentication is used. Provide your username & password in each request.
                 0,
                 0
             ],
-            "dashboardItem": {
-                "id": "53a1f92b-a6cb-4a90-80c4-a92ea02050ce",
+            "metadata": {
+                "descriptions": [
+                    "Teklif Statüsü",
+                    "Offer Table",
+                    null,
+                    null,
+                    null
+                ],
+                "chartType": "PIE",
                 "xAxis": {
-                    "id": "572343b4-e5f0-4aac-a4c3-9bae24a92fef",
-                    "label": "X's",
-                    "labelLanguage2": "X's",
-                    "labelLanguage3": null,
-                    "labelLanguage4": null,
-                    "labelLanguage5": null,
-                    "freq": null,
-                    "xType": "_status",
-                    "intervalSize": 0,
-                    "intervalTerm": null,
-                    "allXLabels": [
+                    "labels": [
                         "X's",
                         "X's",
                         null,
@@ -47,23 +44,15 @@ Basic authentication is used. Provide your username & password in each request.
                     ]
                 },
                 "yAxis": {
-                    "id": "4a465700-4331-4d92-9005-839525328eba",
-                    "label": "Y's",
-                    "labelLanguage2": "Y's",
-                    "labelLanguage3": null,
-                    "labelLanguage4": null,
-                    "labelLanguage5": null,
-                    "yFunction": "COUNT",
-                    "yTerm": null,
-                    "allYLabels": [
+                    "labels": [
                         "Y's",
                         "Y's",
                         null,
                         null,
                         null
-                    ]
-                },
-                "chartType": "PIE"
+                    ],
+                    "functionType": "COUNT"
+                }
             }
         },
         {
@@ -79,20 +68,17 @@ Basic authentication is used. Provide your username & password in each request.
                 0,
                 0
             ],
-            "dashboardItem": {
-                "id": "b03fe7f6-dbb7-4790-ba61-a6e7a4dfe9ee",
+            "metadata": {
+                "descriptions": [
+                    "Aday - Gerçek Müşteri",
+                    "Lead - Real Customer",
+                    null,
+                    null,
+                    null
+                ],
+                "chartType": "COLUMN",
                 "xAxis": {
-                    "id": "dac381e6-f231-4003-85d1-ad22544e47f4",
-                    "label": "X's",
-                    "labelLanguage2": "X's",
-                    "labelLanguage3": null,
-                    "labelLanguage4": null,
-                    "labelLanguage5": null,
-                    "freq": null,
-                    "xType": "t_crm$leadstatuslist",
-                    "intervalSize": 0,
-                    "intervalTerm": null,
-                    "allXLabels": [
+                    "labels": [
                         "X's",
                         "X's",
                         null,
@@ -101,23 +87,15 @@ Basic authentication is used. Provide your username & password in each request.
                     ]
                 },
                 "yAxis": {
-                    "id": "35827f40-92c5-425b-80dc-6b7dcf11facb",
-                    "label": "Y's",
-                    "labelLanguage2": "Y's",
-                    "labelLanguage3": null,
-                    "labelLanguage4": null,
-                    "labelLanguage5": null,
-                    "yFunction": "COUNT",
-                    "yTerm": null,
-                    "allYLabels": [
+                    "labels": [
                         "Y's",
                         "Y's",
                         null,
                         null,
                         null
-                    ]
-                },
-                "chartType": "COLUMN"
+                    ],
+                    "functionType": "COUNT"
+                }
             }
         }
     ]
