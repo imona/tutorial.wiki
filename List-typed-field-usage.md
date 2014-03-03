@@ -18,7 +18,7 @@ For List typed fields that are rendered as twin column select or checkbox group,
   
 Combobox Selected Item's Caption (Entity combobox, List combobox, transient combobox)
   
-    getComponent('fieldName').captionForSelectedItem;  
+    getComponent('comboboxName').captionForSelectedItem;  
   
 
 Caption of a List item can be retrieved by invoking `captionForListItem` method:
