@@ -16,8 +16,12 @@ For List typed fields that are rendered as twin column select or checkbox group,
   
     getComponent("list_field_3").selectByKey(["item1", "item2"]);  
   
+Combobox Selected Item's Caption (Entity combobox, List combobox, transient combobox)
+  
+    getComponent('fieldName').captionForSelectedItem;  
+  
+
 Caption of a List item can be retrieved by invoking `captionForListItem` method:
   
     captionForListItem(getComponent("city_field").value);  
   
-
