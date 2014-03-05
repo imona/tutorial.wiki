@@ -90,7 +90,7 @@ Basic authentication is used. Provide your username & password in each request.
 
 **Service URL:** /rest/task/create  
 **Method:** POST  
-**Parameter:** task details (TaskDto).
+**Parameter:** task details (TaskDto).  
 **Description:** Verifies the user's username & password, creates a task with given object (TaskDto), returns the id of the created task (String).  
 **Sample Request:**  
 
@@ -123,7 +123,7 @@ Basic authentication is used. Provide your username & password in each request.
 
 **Service URL:** /rest/task/claim  
 **Method:** POST  
-**Parameter:** task id (String).
+**Parameter:** task id (String).  
 **Description:** Verifies the user's username & password, claims the task to the user, returns boolean success status.  
 **Sample response:** 
 
@@ -131,7 +131,7 @@ Basic authentication is used. Provide your username & password in each request.
 
 **Service URL:** /rest/task/approve  
 **Method:** POST  
-**Parameter:** task id (String).
+**Parameter:** task id (String).  
 **Description:** Verifies the user's username & password, approves the approval on the task, returns boolean success status.  
 **Sample response:** 
 
@@ -139,7 +139,7 @@ Basic authentication is used. Provide your username & password in each request.
 
 **Service URL:** /rest/task/decline  
 **Method:** POST  
-**Parameter:** task rejection dto (TaskRejectionDto).
+**Parameter:** task rejection dto (TaskRejectionDto).  
 **Description:** Verifies the user's username & password, declines the approval on the task with a given reason, returns boolean success status.  
 **Sample response:** 
 
@@ -147,7 +147,7 @@ Basic authentication is used. Provide your username & password in each request.
 
 **Service URL:** /rest/task/complete  
 **Method:** POST  
-**Parameter:** task id (String).
+**Parameter:** task id (String).  
 **Description:** Verifies the user's username & password, completes the task with given id, returns boolean success status.  
 **Sample response:** 
 
