@@ -5,7 +5,7 @@ Basic authentication is used. Provide your username & password in each request.
 
 ## Services
 
-**Service URL:** /metadata/exposedApps  
+**Service URL:** /rest/metadata/exposedApps  
 **Method:** GET  
 **Description:** Retrieves all business apps as a List.  
 **Sample response:**  
