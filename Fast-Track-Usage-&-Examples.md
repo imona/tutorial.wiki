@@ -62,11 +62,12 @@ field
      name:  (required) name of the field
      caption: (optional) caption of the field
      type:  (optional) type of the field, default value is Text. 
-           { Text | Integer | Double | Date | RichText | TextBox | Email | Rate | Percentage | Currency | List | Long | Departmant | Document | Image | Linkedin }   
+           { Text | Integer | Double | Date | RichText | TextBox | Email | Rate | Percentage | Currency | List | Long | Departmant | Document | Image | Linkedin | EntityList }   
      masked: (optional) true if the field is masked, default value is false.
      mask:   (optional) mask of the field, default value is empty string
-     listtype: (optional) used when the type of field is List. Entity name will be the list type.
+     listtype: (optional) used when the type of field is **List** or **EntityList**. This is **the type of the list** for type List and **the type of entity** for the type EntityList.
      reuse:    (optional) Name of the field. Used when the field is already declared. Enables to use a previously declared field in multiple entities.
+     entityname:    (optional) used when the type is **Entity**, indicates the type of that entity. 
 
 list
     name:   (required) name of the list
