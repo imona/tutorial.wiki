@@ -5,7 +5,7 @@ Basic authentication is used. Provide your username & password in each request.
 
 ## Services
 
-**Service URL:** /rest/businessApp  
+**Service URL:** /metadata/exposedApps  
 **Method:** GET  
 **Description:** Retrieves all business apps as a List.  
 **Sample response:**  
@@ -33,7 +33,7 @@ Basic authentication is used. Provide your username & password in each request.
     ] 
 
 
-**Service URL:** GET - /rest/entity/{**appShortName**}  
+**Service URL:** GET - /rest/metadata/entity/{**appShortName**}  
 **Method:** GET  
 **Description:** Retrieves all entities of the app with the given short name.  
 **Sample response:** 
