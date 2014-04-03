@@ -1,0 +1,33 @@
+The social media sites which use OAuth authentication and supported by ImonaCloud platform are listed under **user** -> **Organization Options** page.
+
+To seamlessy use the rest endpoints of these sites, first the administrator of the organization should authorize a profile to the social media site. Click on the corresponding social media site button in **Organization Options** and complete the authentication.
+
+Now you are able to call rest services using the rest methods of the platform, **without providing a user name and password for basic authentication**. Check [How to make RESTful web service calls][1].
+
+### Examples
+
+#### Linkedin
+
+To post a share to the wall (timeline):
+```javascript
+var content = ["title" : "LinkedIn Developers Documentation On Using the Share API", "description" : "desc", "submitted-url" : "https://developer.linkedin.com/documents/share-api", "submitted-image-url" : "http://m3.licdn.com/media/p/3/000/124/1a6/089a29a.png"];
+var visibility = ["code" : "anyone"];
+var share = ["comment" : "Check out the LinkedIn Share API!", "content" : content, "visibility" : visibility];
+ 
+
+callRestServiceViaPost("https://api.linkedin.com/v1/people/~/shares", share);
+```
+
+#### Foursquare
+
+To get authorized user's details and display the first name:
+```javascript
+var map = ["USER_ID" : "self"];
+ 
+var fsqUser = callRestServiceViaGet("https://api.foursquare.com/v2/users/{USER_ID}?v=20131016", map);
+ 
+info(fsqUser.response.user.firstName);
+```
+
+
+  [1]: https://github.com/imona/tutorial/wiki/How-to-make-RESTful-web-service-calls
