@@ -1,6 +1,6 @@
-Every entity has the following two fields regarding approval status; `current.waitingforapproval`, `current.apprvd`
+Every entity has the following two fields regarding the record's approval status; `current.waitingforapproval`, `current.apprvd`
 
-If both values are null, record has not been saved yet 
+If both values are null, it means record has not been saved yet 
 
 After record is saved;
 If there is no approval definition on the entity, records' apprvd value will be true, waitingforapproval will be false  
