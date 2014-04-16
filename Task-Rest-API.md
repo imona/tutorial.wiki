@@ -152,3 +152,53 @@ Basic authentication is used. Provide your username & password in each request.
 **Sample response:** 
 
     true
+
+**Service URL:** /rest/task/events/{taskId}  
+**Method:** GET  
+**Description:** Verifies the user's username & password, returns the events of the task with given id (EventDto list).  
+**Sample response:**
+  
+    [
+        {
+            "action": "AddUserLink",
+            "message": "sample@email.com_|_assignee",
+            "userId": "sample@email.com",
+            "createDate": 1396862033000,
+            "taskId": "11ff18e0-bac9-4987-a7d2-af55f7a6297d"
+        },
+        {
+            "action": "AddUserLink",
+            "message": "osman@osman.com_|_assignee",
+            "userId": "sample@email.com",
+            "createDate": 1396856030000,
+            "taskId": "11ff18e0-bac9-4987-a7d2-af55f7a6297d"
+        },
+        {
+            "action": "AddGroupLink",
+            "message": "null_|_assignee",
+            "userId": "sample@email.com",
+            "createDate": 1396856024000,
+            "taskId": "11ff18e0-bac9-4987-a7d2-af55f7a6297d"
+        },
+        {
+            "action": "AddGroupLink",
+            "message": "null_|_assignee",
+            "userId": "sample@email.com",
+            "createDate": 1396526959000,
+            "taskId": "11ff18e0-bac9-4987-a7d2-af55f7a6297d"
+        },
+        {
+            "action": "AddGroupLink",
+            "message": "null_|_assignee",
+            "userId": "sample@email.com",
+            "createDate": 1396526727000,
+            "taskId": "11ff18e0-bac9-4987-a7d2-af55f7a6297d"
+        },
+        {
+            "action": "AddGroupLink",
+            "message": "null_|_assignee",
+            "userId": "sample@email.com",
+            "createDate": 1396280012000,
+            "taskId": "11ff18e0-bac9-4987-a7d2-af55f7a6297d"
+        }
+    ]
