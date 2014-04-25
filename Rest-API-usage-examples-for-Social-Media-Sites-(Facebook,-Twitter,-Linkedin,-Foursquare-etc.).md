@@ -29,5 +29,14 @@ var fsqUser = callRestServiceViaGet("https://api.foursquare.com/v2/users/{USER_I
 info(fsqUser.response.user.firstName);
 ```
 
+To check-in at Hagia Sophia with its venue id and display the venue name from result:
+```javascript
+var url = "https://api.foursquare.com/v2/checkins/add?v={v}&venueId={venueId}&broadcast={broadcast}";
+var urlParameters = ["v" : "20131016", "venueId" : "4bc8088f15a7ef3b6b857ada", "broadcast" : "public"];
+var result = callRestServiceViaPost(url, null, urlParameters);
+var placeName = result.response.checkin.venue.name;
+info("Checkin yapıldı. Mekan Adı: " + placeName);
+```
+
 
   [1]: https://github.com/imona/tutorial/wiki/How-to-make-RESTful-web-service-calls
