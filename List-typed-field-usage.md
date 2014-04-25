@@ -25,3 +25,6 @@ Caption of a List item can be retrieved by invoking `captionForListItem` method:
   
     captionForListItem(getComponent("city_field").value);  
   
+Querying an enity with List on it;  
+
+    var listofitems = "from entityname e where e.listtypefield.key = " + filtercode;  
