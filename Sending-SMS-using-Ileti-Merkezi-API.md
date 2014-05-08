@@ -20,7 +20,7 @@ Rest endpoint URL: **http://api.iletimerkezi.com/v1/send-sms/get/**
 
 #### 3. Example Usage
 
-**Note: ** Phone number must be in **5XXXXXXXXX** format. It **should not start with 0 or +**.
+**Note**: Phone number must be in **5XXXXXXXXX** format. It **should not start with 0 or +**.
 
 ```javascript
 var map = ["username" : "5326830335", "password" : "Iletimerkezi9602392", "sender" : "IMONACLOUD", "receipents" : "5321234567", "text" : "Hello Mobile Phone!"];
