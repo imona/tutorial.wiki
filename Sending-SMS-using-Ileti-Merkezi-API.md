@@ -1,6 +1,8 @@
 #### 1. Service Info
 ImonaCloud can send SMSs by service scripts using the APIs of **Ileti Merkezi**.  
-For more information about REST calls from ImonaCloud: [**How to make RESTful web service calls** ](https://github.com/imona/tutorial/wiki/How-to-make-RESTful-web-service-calls)  
+For more information about REST calls from ImonaCloud:  
+[**How to make RESTful web service calls** ](https://github.com/imona/tutorial/wiki/How-to-make-RESTful-web-service-calls)      
+
 Ileti Merkezi accepts rest **GET** requests to send SMS to a given mobile phone number.  
 
 Rest endpoint URL: **http://api.iletimerkezi.com/v1/send-sms/get/**
