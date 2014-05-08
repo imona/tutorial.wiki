@@ -51,13 +51,25 @@ if (!results.isEmpty()) {
 }
 ```
 
-### 3. Pin click listener event
+### 3. Map click listener event
+
+A click listener can be added to the map, triggering when a point on the map is clicked. To add:  
+1. Right click on the map field in edit mode  
+2. Listener.. - Click Listener  
+
+The script saved on that listener will trigger when any point on the map is clicked (excluding markers). In that script, **latitude and longitude of the clicked point** can be accessed. The variables are: `pointLatitude` and `pointLongitude`  
+
+Usage Example:
+```javascript
+info("<br/>" + "Latitude: " + pointLatitude + "<br/>" + "Longitude: " + pointLongitude);
+```
+### 4. Pin click listener event
 
 A pin click listener can be added to the map, triggering when a pin on the map is clicked. To add:  
 1. Right click on the map field in edit mode  
 2. Listener.. - Pin Click Listener  
 
-The script saved on that listener will trigger whn a pin is clicked. In that script, **latitude and longitude of the pin** can be accessed. The variables are: `vectorLatitude` and `vectorLongitude`  
+The script saved on that listener will trigger when a pin is clicked. In that script, **latitude and longitude of the pin** can be accessed. The variables are: `vectorLatitude` and `vectorLongitude`  
 
 Usage Example:
 ```javascript
