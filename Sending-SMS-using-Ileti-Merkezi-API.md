@@ -20,8 +20,10 @@ Rest endpoint URL: **http://api.iletimerkezi.com/v1/send-sms/get/**
 
 #### 3. Example Usage
 
+**Note: ** Phone number must be in **5XXXXXXXXX** format. It **should not start with 0 or +**.
+
 ```javascript
-var map = ["username" : "5326830335", "password" : "Iletimerkezi9602392", "sender" : "IMONACLOUD", "receipents" : "+905321234567", "text" : "Hello Mobile Phone!"];
+var map = ["username" : "5326830335", "password" : "Iletimerkezi9602392", "sender" : "IMONACLOUD", "receipents" : "5321234567", "text" : "Hello Mobile Phone!"];
 
 callRestServiceViaGet("http://api.iletimerkezi.com/v1/send-sms/get/?username={username}&password={password}&sender={sender}&receipents={receipents}&text={text}", map);
 ```
