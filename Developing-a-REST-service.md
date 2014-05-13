@@ -25,7 +25,8 @@ A response entity can be specified for a service. Once it is specified, the serv
   
 If the service uses POST method, it may define a request entity as well. Callers of the service need to provide a JSON object that correspond to the entity in their requests. This object can be used in the service script as *input*.
 
-**Example:**  A service uses an entity named "Customer" as its request entity. The "Customer" entity has a term named "name". Clients of the service may send the following request to save a new Customer:
+**Example:**  
+A service uses an entity named "Customer" as its request entity. The "Customer" entity has a term named "name". Clients of the service may send the following request to save a new Customer:
 
     {
       "name": "Mike"
