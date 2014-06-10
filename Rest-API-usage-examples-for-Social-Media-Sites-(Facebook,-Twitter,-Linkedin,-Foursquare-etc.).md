@@ -6,6 +6,14 @@ Now you are able to call rest services using the rest methods of the platform, *
 
 ### Examples
 
+#### Twitter
+To update the status (post a tweet):
+```javascript
+var map = ["status" : ["@mentioneduser This is a test tweet! Hello world!"]];
+var postUrl = 'https://api.twitter.com/1.1/statuses/update.json';
+var resp = callRestServiceViaPost(postUrl, map);
+```
+
 #### Linkedin
 
 To post a share to the wall (timeline):
