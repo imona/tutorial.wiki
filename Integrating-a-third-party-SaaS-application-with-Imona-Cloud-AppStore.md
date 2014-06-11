@@ -1,3 +1,5 @@
+All the code examples use Apache Oltu OAuth2 Client, which can be found  at http://oltu.apache.org/  
+
 Authentication:
 ===============
 AppStore uses OAuth2 protocol to authenticate third party SaaS applications that want to integrate with it. Authorization code grant is used for this purpose. From this point on, we will refer to the third party SaaS application as the client, and the AppStore as the server.  
