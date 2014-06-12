@@ -7,7 +7,7 @@ Basic authentication is used. Provide your username & password in each request.
 
 **Service URL:** /rest/metadata/viewState/{appShortName}/{entityName}
 **Method:** GET  
-**Description:** Returns the latest view state, its field states and the services on them 
+**Description:** Returns the latest view state, its field states and the services on them  
 **Sample response:**  
 ```javascript
 {
