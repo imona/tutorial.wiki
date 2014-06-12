@@ -5,7 +5,7 @@ Basic authentication is used. Provide your username & password in each request.
 
 ## Services
 
-**Service URL:** /rest/metadata/viewState/{appShortName}/{entityName}
+**Service URL:** /rest/metadata/viewState/{appShortName}/{entityName}  
 **Method:** GET  
 **Description:** Returns the latest view state, its field states and the services on them  
 **Sample response:**  
