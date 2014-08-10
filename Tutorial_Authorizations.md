@@ -8,7 +8,7 @@ Groups can also have resources, but only application permissions can be given to
 
 There are basically 4 types of resources:
 
-### 1 - Platform Abilities
+## 1 - Platform Abilities
 
 - **editPanel.developer**: Developer ability. This ability is required to edit any application such as creating entities, fields, menu items etc.
 
@@ -27,13 +27,13 @@ Editing an application is only possible if the application **is not downloaded f
 - **manage** : Ability needed to make manage button available to the user.
 - **orgOptions** : Ability needed to make organization options button available to the user.
 
-### 2 - Data Restrictions
+## 2 - Data Restrictions
 
-# Applications
+### a - Applications
 
 As previously mentioned, Applications are also resources and access to them can be given to the groups or roles. A user cannot use the applications which are not a given resource to at least one of his groups/roles. Application permissions can be managed under `Manage` - `Groups` and `Manage` - `Roles` tab.
 
-### 3 - Screens
+### b - Screens
 Screens have 3 permission levels: **Editable, Read-Only and Hidden**.
 
 By default, if a user has an application as resource, he also has edit permission to all entities of this application. This permissions can be restricted by two resources:
@@ -41,7 +41,7 @@ By default, if a user has an application as resource, he also has edit permissio
 
 - **\<appname\>.\<entityname\>.hidden** : If the user has this resource, he cannot view or edit this entity's contents.
 
-### 4 - Fields
+### c - Fields
 
 Like entities, fields also have 3 permission levels: **Editable, Read-Only and Hidden**.
 
@@ -49,4 +49,10 @@ By default, if a user has an application as resource, he also has edit permissio
 - **\<appname\>.\<entityname\>.\<fieldname\>.view** : If the user has this resource, he can only view the field in this entity but cannot edit its contents, it will be disabled.
 
 - **\<appname\>.\<entityname\>.\<fieldname\>.hidden** : If the user has this resource, this field will be hidden to the user.
+
+### d - Menu Items
+
+Menu Items have 2 permission levels: **Accessible and Hidden**.
+By default, if a user has an application as resource, he also has edit permission to all menu items of this application. This permissions can be restricted by two resources:
+- **\<appname\>.\<entityname\>.\<menuitemname\>.hidden** : If the user has this resource, this menu item will be hidden to the user.
 
