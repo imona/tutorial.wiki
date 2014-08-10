@@ -1,6 +1,6 @@
-Authorization system of the ImonaCloud platform uses the terms `Platform Abilities`, `Applications`, `Groups` and `Roles`.
+Authorization system of the ImonaCloud platform uses the terms `Platform Abilities`, `Data Restrictions` `Applications`, `Groups` and `Roles`.
 
-Basically, all basic permissions (which are called `Platform Abilities`), applications of organizations, entities of applications and fields of entities are called resources.
+Basically, there are 2 main types of authorizations, `Platform Abilities` and `Data Restrictions`. Platform Abilities represents the general authorizations of the platform. Data Restrictions are used to prevent user to access specific resources; applications of organizations, entities of applications and fields of entities.
 
 A role consists of application users and can contain specific resources. Roles provide authorization management for users. Specific authorizations can be given to a group.  
 
@@ -27,7 +27,9 @@ Editing an application is only possible if the application **is not downloaded f
 - **manage** : Ability needed to make manage button available to the user.
 - **orgOptions** : Ability needed to make organization options button available to the user.
 
-### 2 - Applications
+### 2 - Data Restrictions
+
+# Applications
 
 As previously mentioned, Applications are also resources and access to them can be given to the groups or roles. A user cannot use the applications which are not a given resource to at least one of his groups/roles. Application permissions can be managed under `Manage` - `Groups` and `Manage` - `Roles` tab.
 
