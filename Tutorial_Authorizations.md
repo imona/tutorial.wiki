@@ -56,3 +56,8 @@ Menu Items have 2 permission levels: **Accessible and Hidden**.
 By default, if a user has an application as resource, he also has edit permission to all menu items of this application. This permissions can be restricted by two resources:
 - **\<appname\>.\<entityname\>.\<menuitemname\>.hidden** : If the user has this resource, this menu item will be hidden to the user.
 
+### e - List Items
+
+List items have 2 permission levels: **AddItem disabled and AddItem enabled**. By default, if a user has an application as resource, he also has edit permission to all list items of this application. This permissions can be restricted by one resource
+- **\<appname\>.\<entityname\>.\<listitemname\>.addItem** : If the user has this resource, the plus button to add items will be disabled for the user.
+It must be remembered that list items are also fields so field permission levels applies to list items.
