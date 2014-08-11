@@ -62,3 +62,5 @@ List items have 2 permission levels: **AddItem disabled and AddItem enabled**. B
 - **\<appname\>.\<entityname\>.\<listitemname\>.addItem** : If the user has this resource, the plus button to add items will be disabled for the user.
 
 It must be remembered that list items are also fields so field permission levels applies to list items.
+
+![](C:\git\imonacloud\imona-explorer\src\main\webapp\VAADIN\themes\imona_custom\screenshots\wiki-authorization_tutorial.jpg)
