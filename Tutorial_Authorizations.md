@@ -63,4 +63,5 @@ List items have 2 permission levels: **AddItem disabled and AddItem enabled**. B
 
 It must be remembered that list items are also fields so field permission levels applies to list items.
 
-![](C:\git\imonacloud\imona-explorer\src\main\webapp\VAADIN\themes\imona_custom\screenshots\wiki-authorization_tutorial.jpg)
+![](https://github.com/bahadirodevci/imonacloud/imona-explorer/src/main/webapp/VAADIN/themes/imona_custom/img/badges/brain.png)
+
