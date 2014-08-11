@@ -63,6 +63,8 @@ List items have 2 permission levels: **AddItem disabled and AddItem enabled**. B
 
 It must be remembered that list items are also fields so field permission levels applies to list items.
 
+### Example
+
 ![asdf](https://github.com/bahadirodevci/imonacloud/blob/68bf11f6dfa825b491e8dd00847684f8e1125aaa/imona-explorer/src/main/webapp/VAADIN/themes/imona_custom/screenshots/wiki-authorization_tutorial.jpg)
 
 - Selected Data Restrictions represents restricted access to specific components of the application.
