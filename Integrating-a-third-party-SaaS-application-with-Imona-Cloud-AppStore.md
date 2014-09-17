@@ -3,7 +3,7 @@ To Add an application to ImonaCloud AppStore you need to have a developer accoun
 
 ![](http://s28.postimg.org/rctztyvfx/image.png) 
 
-After login you will click on the developer link in the left menu of our AppStore
+After completing registration and login steps, you need to click on the developer link in the left menu of the App Store
 
 ![](http://s29.postimg.org/ebn3mpvd3/image.png)
 
