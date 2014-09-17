@@ -1,9 +1,9 @@
-**Add App to AppStore:**
+**Add App to AppStore:** 
 To Add an application to ImonaCloud AppStore you need to have a developer account. You can get a developer account by using the link in the bottom of this page 
 
 ![](http://s28.postimg.org/rctztyvfx/image.png) 
 
-After than you will click on the developer link in the left menu of our AppStore
+After login you will click on the developer link in the left menu of our AppStore
 
 ![](http://s29.postimg.org/ebn3mpvd3/image.png)
 
@@ -13,6 +13,22 @@ in this page you will click add button and Add app to market wizard will be open
 
 Note:  
 Developer will set the client id in the previous picture using App short name filed. client id will be used later by oauth2 protocol to integrate your third party app with our AppStore.(max length of client id is 8 letters)
+
+in the wizard you have the following steps : 
+1- Application Info : you will enter the client id (app short name ) ,name of your application using the required languages , sector and department of your app (can be used to filter your app in our market) , your application logo and your application banner.
+2- Description : you will enter short and detail description of your app using the required languages.
+3- ScreenShots : here you will add screenshots of your app and they will be displayed to the end user by our AppStore.
+4- Videos : you can add some videos about your app in this section 
+5- Provider : here you will enter information about your company as a developer of the app.
+6- Release Notes : you can add some notes about this version of the app. 
+7- Payment Plan : here you can select the price which the end user will pay when he wants to use your app and you can specify if you will allow the user to use your app in trial period.
+8- References : in this section you can add some of the companies that are already using your application to convince the end user to buy your app. 
+9- integration : if you are using our platform to developer your app you can skip this page, but for the third party apps you have to fill this page with your urls like the following examples : 
+
+![](http://s8.postimg.org/qdme7otdh/image.png)
+
+These urls will be used by AppStore to call your third party App and it will be explained later in this page.
+ 
    
 All the code examples use Apache Oltu OAuth2 Client, which can be found  at http://oltu.apache.org/  
 
@@ -111,10 +127,6 @@ Endpoints that need to be implemented:
  Sample URL: `https://www.samplesaas.com/addUser?event={eventId}`
  - Remove user from app notification endpoint: Called by the AppStore when an organization admin removes a user from the app. Needs to have a placeholder `{eventId}` in it. The AppStore makes a HTTP GET request to this URL, replacing `{eventId}` with the ID of the event that occurred(delete user from app event in this case). Example implementation for this endpoint can be found in `com.imona.samplesaas.servlet.RemoveUserEndpoint` class. 
  Sample URL: `https://www.samplesaas.com/removeUser?event={eventId}`  
-
-Developer will enter these urls in Add app to marketplace wizard like the following: 
-
-![](http://s8.postimg.org/qdme7otdh/image.png)
 
 **The event mechanism:**
 As you can see above, there are three event notification endpoints that are implemented on the client side. When a subscription related event is triggered by a user on the AppStore, the corresponding event endpoint is called by the AppStore. Each call holds an `eventId` in it, which points to a specific subscription event that occured on the AppStore. Upon receiving an event notification in these endpoints, the client needs to make a REST call to the Event Info Endpoint of the AppStore, to receive the details of the event. Once the client gets the event details from the AppStore, it makes the necessary arrangements on its side. These may be listed as:
