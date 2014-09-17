@@ -24,6 +24,12 @@ Example of this process can be seen in `com.imona.samplesaas.oauth.OauthUtils.as
     
 As you can see, the client provides the client ID, redirect URI and sets "code" as the response type. Then it redirects the user to the resulting URI (which means it makes a request to the URL). 
 
+Note:  
+Developer will set the client id in Add App to marketplace wizard using App short name filed like the following: 
+  
+![](http://s14.postimg.org/6x8cdxpap/image.png) 
+
+
 **Ask for token:**
 
 After the client makes a request to the authorization URL, the server responds to the redirection URL, adding the code as a query parameter to the URL. This results in a request to a URL such as `https://www.sampleSaas.com/redirectUri?code=1234` being made. Now that the client has the code, it can make a request to the server's token endpoint to gather an access token, which would allow it to make authorized requests to the server.
