@@ -102,7 +102,7 @@ Endpoints that need to be implemented:
  - Remove user from app notification endpoint: Called by the AppStore when an organization admin removes a user from the app. Needs to have a placeholder `{eventId}` in it. The AppStore makes a HTTP GET request to this URL, replacing `{eventId}` with the ID of the event that occurred(delete user from app event in this case). Example implementation for this endpoint can be found in `com.imona.samplesaas.servlet.RemoveUserEndpoint` class. 
  Sample URL: `https://www.samplesaas.com/removeUser?event={eventId}`  
 
-Developer will enter these urls in Add app to marketplace wizard like the following : 
+Developer will enter these urls in Add app to marketplace wizard like the following: 
 
 ![](http://s8.postimg.org/qdme7otdh/image.png)
 
