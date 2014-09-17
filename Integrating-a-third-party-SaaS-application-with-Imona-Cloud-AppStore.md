@@ -1,3 +1,19 @@
+**Add App to AppStore:**
+To Add an application to ImonaCloud AppStore you need to have a developer account. You can get a developer account by using the link in the bottom of this page 
+
+![](http://s28.postimg.org/rctztyvfx/image.png) 
+
+After than you will click on the developer link in the left menu of our AppStore
+
+![](http://s29.postimg.org/ebn3mpvd3/image.png)
+
+in this page you will click add button and Add app to market wizard will be opened for you to enter the information about your app like the following image: 
+
+![](http://s14.postimg.org/6x8cdxpap/image.png) 
+
+Note:  
+Developer will set the client id in the previous picture using App short name filed. client id will be used later by oauth2 protocol to integrate your third party app with our AppStore.(max length of client id is 8 letters)
+   
 All the code examples use Apache Oltu OAuth2 Client, which can be found  at http://oltu.apache.org/  
 
 Authentication:
@@ -23,12 +39,6 @@ Example of this process can be seen in `com.imona.samplesaas.oauth.OauthUtils.as
     resp.sendRedirect(request.getLocationUri());
     
 As you can see, the client provides the client ID, redirect URI and sets "code" as the response type. Then it redirects the user to the resulting URI (which means it makes a request to the URL). 
-
-Note:  
-Developer will set the client id in Add App to marketplace wizard using App short name filed like the following: 
-  
-![](http://s14.postimg.org/6x8cdxpap/image.png) 
-
 
 **Ask for token:**
 
