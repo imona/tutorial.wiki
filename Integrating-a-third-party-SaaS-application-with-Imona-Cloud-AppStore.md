@@ -15,6 +15,7 @@ Note:
 Developer will set the client id in the previous picture using App short name filed. client id will be used later by oauth2 protocol to integrate your third party app with our AppStore.(max length of client id is 8 letters)
 
 in the wizard you have the following steps : 
+
 1- Application Info : you will enter the client id (app short name ) ,name of your application using the required languages , sector and department of your app (can be used to filter your app in our market) , your application logo and your application banner. 
 
 2- Description : you will enter short and detail description of your app using the required languages. 
