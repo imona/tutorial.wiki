@@ -102,6 +102,10 @@ Endpoints that need to be implemented:
  - Remove user from app notification endpoint: Called by the AppStore when an organization admin removes a user from the app. Needs to have a placeholder `{eventId}` in it. The AppStore makes a HTTP GET request to this URL, replacing `{eventId}` with the ID of the event that occurred(delete user from app event in this case). Example implementation for this endpoint can be found in `com.imona.samplesaas.servlet.RemoveUserEndpoint` class. 
  Sample URL: `https://www.samplesaas.com/removeUser?event={eventId}`  
 
+Developer will enter these urls in Add app to marketplace wizard like the following : 
+
+![](http://s8.postimg.org/qdme7otdh/image.png)
+
 **The event mechanism:**
 As you can see above, there are three event notification endpoints that are implemented on the client side. When a subscription related event is triggered by a user on the AppStore, the corresponding event endpoint is called by the AppStore. Each call holds an `eventId` in it, which points to a specific subscription event that occured on the AppStore. Upon receiving an event notification in these endpoints, the client needs to make a REST call to the Event Info Endpoint of the AppStore, to receive the details of the event. Once the client gets the event details from the AppStore, it makes the necessary arrangements on its side. These may be listed as:
 
