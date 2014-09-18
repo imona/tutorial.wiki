@@ -38,7 +38,18 @@ in the wizard you have the following steps :
 ![](http://s8.postimg.org/qdme7otdh/image.png)
 
 These urls will be used by AppStore to call your third party App and it will be explained later in this page.
- 
+
+**Publish App to AppStore:**  
+
+In the developer page there is an publish button. First select an application from the draft apps and then click on publish button. You will see the following screen: 
+
+![](http://s3.postimg.org/3mw6hip1v/111.png) 
+
+by default the app will be published to our center AppStore even if you didn't select any of installation targets and if you select them the app will be published according to the selected targets. After publishing the app the market admin should approve the app so the end user can see it in the AppStore.
+
+**Edit App in AppStore:**  
+
+In the developer page there is an edit button. First select an application from the draft apps and then click on edit button. If the app is published then the version of the app will be increased by one and this new version will be not published so you can edit the information of your app in the wizard and publish it again. If the app is platform app the new script of the app will be updated when you click the publish button.
    
 All the code examples use Apache Oltu OAuth2 Client, which can be found  at http://oltu.apache.org/  
 
