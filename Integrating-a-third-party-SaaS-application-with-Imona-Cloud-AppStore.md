@@ -41,7 +41,7 @@ These urls will be used by AppStore to call your third party App and it will be 
 
 **Publish App to AppStore:**  
 
-In the developer page there is an publish button. First select an application from the draft apps and then click on publish button. You will see the following screen: 
+In the developer page there is publish button. First select an application from the draft apps and then click on publish button. You will see the following screen: 
 
 ![](http://s3.postimg.org/3mw6hip1v/111.png) 
 
