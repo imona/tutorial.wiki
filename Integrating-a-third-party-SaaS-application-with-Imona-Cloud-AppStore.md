@@ -59,7 +59,7 @@ AppStore uses OAuth2 protocol to authenticate third party SaaS applications that
   
 **Ask for authorization code:**
 
-Client first needs to obtain an authorization code from the server at this URL: https://store.imonacloud.com/store/oauth/authorize. The following information needs to be provided while requesting an authorization code:
+Client first needs to obtain an authorization code from the server at this URL: https://www.imona.com/store/oauth/authorize. The following information needs to be provided while requesting an authorization code:
 
  - Client ID that is given to the app while adding to marketplace
  - A redirect URI which the server will send a response to
@@ -81,7 +81,7 @@ As you can see, the client provides the client ID, redirect URI and sets "code" 
 
 After the client makes a request to the authorization URL, the server responds to the redirection URL, adding the code as a query parameter to the URL. This results in a request to a URL such as `https://www.sampleSaas.com/redirectUri?code=1234` being made. Now that the client has the code, it can make a request to the server's token endpoint to gather an access token, which would allow it to make authorized requests to the server.
 
-In order to obtain the access token, a request to https://store.imonacloud.com/store/oauth/token needs to be made along with the following information:
+In order to obtain the access token, a request to https://www.imona.com/store/oauth/token needs to be made along with the following information:
 
  - Cliend ID as in the previous step
  - Client secret which is also given to the app while adding it to marketplace
@@ -160,7 +160,7 @@ Endpoints provided by the AppStore:
 -----------------------------------
  There are two endpoints on AppStore that serve protected resources:
  
- 1. **User Info Endpoint:** Located at https://store.imonacloud.com/store/userinfo. Accepts HTTP GET requests, returns the currently logged in user's information as JSON. Once the client is authenticated via OAuth2, it may query the server for user's extra info. This also serves the purpose of logging the user in. It's generally called upon successful completion of the OAuth2 process.
+ 1. **User Info Endpoint:** Located at https://www.imona.com/store/userinfo. Accepts HTTP GET requests, returns the currently logged in user's information as JSON. Once the client is authenticated via OAuth2, it may query the server for user's extra info. This also serves the purpose of logging the user in. It's generally called upon successful completion of the OAuth2 process.
 Sample response:
   
         {
@@ -170,7 +170,7 @@ Sample response:
         }
     
 
- 2. **Event Info Endpoint:** Located at https://store.imonacloud.com/store/event. Accepts HTTP GET requests, returns the details for the event with the given ID. ID for the event is passed to this endpoint in the URL such as https://store.imonacloud.com/store/event/123456. 
+ 2. **Event Info Endpoint:** Located at https://www.imona.com/store/event. Accepts HTTP GET requests, returns the details for the event with the given ID. ID for the event is passed to this endpoint in the URL such as https://www.imona.com/store/event/123456. 
 Sample response:
 
         {
