@@ -2,9 +2,9 @@ Authorization system of the ImonaCloud platform uses the terms `Platform Abiliti
 
 Basically, there are 2 main types of authorizations, `Platform Abilities` and `Data Restrictions`. Platform Abilities represents the general authorizations of the platform. Data Restrictions are used to prevent user to access specific resources; applications of organizations, entities of applications and fields of entities.
 
-A role consists of application users and can contain specific resources. Roles provide authorization management for users. Specific authorizations can be given to a group.  
+A role consists of application users and can contain specific authorizations. Roles provide authorization management for users. Specific authorizations can be given to a group.  
 
-Groups can also have resources, but only application permissions can be given to the groups.
+Groups can also have authorizations, but only application permissions can be given to the groups.
 
 There are basically 4 types of resources:
 
@@ -31,37 +31,62 @@ Editing an application is only possible if the application **is not downloaded f
 
 ### a - Applications
 
-As previously mentioned, Applications are also resources and access to them can be given to the groups or roles. A user cannot use the applications which are not a given resource to at least one of his groups/roles. Application permissions can be managed under `Manage` - `Groups` and `Manage` - `Roles` tab.
+Authorization levels for applications of the organizations can be managed. A user cannot use the applications which are not a given resource to at least one of his groups/roles. Application permissions can be managed under `Manage` - `Groups` and `Manage` - `Roles` tab.
+
+Applications have 1 authorization type: **visible**.
+
+- visible : If the user has this resource, he/she can access the app.
+
 
 ### b - Screens
-Screens have 3 permission levels: **Editable, Read-Only and Hidden**.
+Screens have 2 authorization types: **visible and editable**.
 
-By default, if a user has an application as resource, he also has edit permission to all entities of this application. This permissions can be restricted by two resources:
-- **\<appname\>.\<entityname\>.view** : If the user has this resource, he can only view the entity but cannot edit its contents.
+By default, if a user has the authorization to access an application, he also has view and edit permission to all entities of this application. This permissions can be restricted by two authorization types:
 
-- **\<appname\>.\<entityname\>.hidden** : If the user has this resource, he cannot view or edit this entity's contents.
+- visible : If the user has this resource, he/she can view and edit the entity.
+- editable : If the user has this resource, he/she can't edit the entity but can view it's contents.
 
 ### c - Fields
 
-Like entities, fields also have 3 permission levels: **Editable, Read-Only and Hidden**.
+Fields have 2 authorization types: **visible and editable**.
 
-By default, if a user has an application as resource, he also has edit permission to all fields of all entities of this application. This permissions can be restricted by two resources:
-- **\<appname\>.\<entityname\>.\<fieldname\>.view** : If the user has this resource, he can only view the field in this entity but cannot edit its contents, it will be disabled.
+By default, if a user has the authorization to access an application, he also has edit permission to all fields of all entities of this application. This permissions can be restricted by two authorization types:
 
-- **\<appname\>.\<entityname\>.\<fieldname\>.hidden** : If the user has this resource, this field will be hidden to the user.
+- visible : If the user has this resource, he/she can view and edit the field.
+- editable : If the user has this resource, he/she can't edit the field but can view it's contents.
+
+List type of fields have an additional **add item** permission type.
+
+- add item : If the user has this resource, he/she can add item to list.
 
 ### d - Menu Items
 
-Menu Items have 2 permission levels: **Accessible and Hidden**.
-By default, if a user has an application as resource, he also has edit permission to all menu items of this application. This permissions can be restricted by two resources:
-- **\<appname\>.\<entityname\>.\<menuitemname\>.hidden** : If the user has this resource, this menu item will be hidden to the user.
+Menu Items have 1 permission type: **visible**.
+By default, if a user has the authorization to access an application, he also has edit permission to all menu items of this application. This permissions can be restricted by one authorization type:
 
-### e - List Items
+- visible : If the user has this resource, this menu item will be visible to the user.
 
-List items have 2 permission levels: **AddItem disabled and AddItem enabled**. By default, if a user has an application as resource, he also has edit permission to all list items of this application. This permissions can be restricted by one resource
-- **\<appname\>.\<entityname\>.\<listitemname\>.addItem** : If the user has this resource, the plus button to add items will be disabled for the user.
+## Data Restriction Authorizations Tree Structure
 
-It must be remembered that list items are also fields so field permission levels applies to list items.
+The components that are subject to data restriction authorization operations are organized as a tree structure:
+
+- Application: Top element of the tree
+- Screens: Sub elements of the application
+- Fields: Sub elements of the screens
+- Menu Items: Sub elements of the application
+
+There are 3 type of checkboxes for each authorization type. Each component has the related checkboxes in horizontal extent:
+
+- Visible: Represents the **visible** authorization type. 
+- Editable: Represents the **editable** authorization type.
+- Add Item: Represents the **add item** authorization type.
+
+Simple rules apply to data restriction authorization tree:
+
+- If a component is not authorized, all of it's sub components are not authorized.
+- If a component is authorized, it's parent components are also authorized.
+- If a component has the **editable** authorization, it also has the **visible** authorization.
+- If a component has the **add item** authorization, it also has the **editable** authorization.
 
 ### Example
 
