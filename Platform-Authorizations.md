@@ -68,7 +68,7 @@ By default, if a user has the authorization to access an application, he also ha
 
 ## Data Restriction Authorizations Tree Structure
 
-The components that are subject to data restriction authorization operations are organized as a tree structure:
+For the management of data restrictions, first an app is chosen from the checkbox, then the table is filled in a tree structure with the app components that are subject to data restriction authorization operations;
 
 - Application: Top element of the tree
 - Screens: Sub elements of the application
