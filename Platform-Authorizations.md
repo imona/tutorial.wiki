@@ -90,7 +90,7 @@ Simple rules apply to data restriction authorization tree:
 
 ### Example
 
-![asdf](https://github.com/bahadirodevci/imonacloud/blob/68bf11f6dfa825b491e8dd00847684f8e1125aaa/imona-explorer/src/main/webapp/VAADIN/themes/imona_custom/screenshots/wiki-authorization_tutorial.jpg)
+![asdf](https://github.com/bahadirodevci/imonacloud/blob/development/imona-explorer/src/main/webapp/VAADIN/themes/imona_custom/screenshots/wiki-authorization_tutorial.jpg)
 
 - Selected Data Restrictions represents restricted access to specific components of the application. i.e. Model.Design.Content Colour Code field is hidden to the users of the role.
 - Selected Platform Abilities represents the granted authorizations for the platform. i.e. Adding Applications is allowed for the users of the role.
