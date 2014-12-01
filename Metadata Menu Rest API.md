@@ -1,8 +1,8 @@
 This service returns list of menu that developer added in the platform for the specific application with their icons.
 
 The menu has three types : Plain , Entity , Service  
-if type is Entity the entityID will contain the id of the entity that we want to open when the user clicks on the item. 
-if type is service the script will contain the script that will be executed when the user clicks on the item. 
+if type is Entity the entityID will contain the id of the entity that we want to open when the user clicks on the item.  
+if type is service the script will contain the script that will be executed when the user clicks on the item.  
 
 ## Authentication method  
 Basic authentication is used. Provide your username & password in each request.  
