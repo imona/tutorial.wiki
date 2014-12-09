@@ -8,7 +8,7 @@ can be used to retrieve charts on dashborad that are configured for an app.
 * [[Metadata Rest API|Metadata-Rest-API]]
 can be used to query metadata of business apps.
 * [[Metadata Menu Rest API|Metadata-Menu-Rest-API]]
-This service returns list of menu items that developer added in the platform for the specific application with their icons.
+service returns list of menu items that developer added in the platform for the specific application with their icons.
 * [[Operational Data API|Operational-Data-Rest-API]]
 can be used to insert operational data to the Imona platform.
 
