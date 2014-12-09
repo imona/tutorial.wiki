@@ -1,4 +1,4 @@
-Welcome to the ImonaCloud Tutorial Wiki!
+**_Welcome to the ImonaCloud Tutorial Wiki!_**
 
 **Platform APIs**  
 * [[App Script API|App-Script-API]]
@@ -18,4 +18,55 @@ can be used to query users, roles and departments of an organization from the Im
 
 **Usage**  
 
+* [[Common Functions(creation and usage)|Creation-and-Usage-of-Common-Functions]]
+* [[Fast Track (including examples)|Fast-Track-Usage-&-Examples]]
+*
 
+
+* Home
+This page
+ 
+** API **
+
+* Backend Service Methods
+* Developing a REST service
+* App Script API
+* Chart Rest API
+* Login Rest API
+* Metadata Menu Rest API
+* Metadata Rest API
+* Operational Data Rest API
+* Rest API for querying all records for Lists
+* Rest API usage examples for Social Media Platforms (Facebook, Twitter, Linkedin, Foursquare etc.)
+* Rest APIs exception handling
+* Sending SMS using Ileti Merkezi API
+* Task Rest API
+* User Creation Rest API
+* User Data Rest API
+ 
+** App Development **
+
+* Creation and Usage of Common Functions
+* Fast Track Usage & Examples
+* Hidden Attributes of Entity Records in ImonaCloud Platform
+* How to Build Reports using JasperReports
+* How to make RESTful web service calls
+* List typed field usage
+* Usage of Radio Button Group
+* Usage of the file field to generate Jasper Reports
+* Usage of the map field
+* UI Service Methods
+ 
+** Marketing **
+
+* Integrating a third party SaaS application with Imona Cloud AppStore
+ 
+** Authorization **
+
+* Approval Mechanism and using it programmatically
+* Platform Authorizations
+ 
+** Platform Settings **
+
+* Adding a filter to the main table of an entity
+* Social Media Integration of Imona Applications
