@@ -16,6 +16,6 @@ can be used to insert operational data to the Imona platform.
 * [[User Data Rest API|User-Data-Rest-API]]
 can be used to query users, roles and departments of an organization from the Imona platform.
 
-
+**Usage**  
 
 
