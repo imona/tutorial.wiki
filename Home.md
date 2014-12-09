@@ -11,6 +11,10 @@ can be used to query metadata of business apps.
 service returns list of menu items that developer added in the platform for the specific application with their icons.
 * [[Operational Data API|Operational-Data-Rest-API]]
 can be used to insert operational data to the Imona platform.
+* [[Task Rest API|Task-Rest-API]] 
+* [[User Creation Rest API|User-Creation-Rest-API]]
+* [[User Data Rest API|User-Data-Rest-API]]
+can be used to query users, roles and departments of an organization from the Imona platform.
 
 
 
