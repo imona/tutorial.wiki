@@ -26,7 +26,7 @@ can be used to query users, roles and departments of an organization from the Im
 * Home
 This page
  
-** API **
+**APIs**
 
 * Backend Service Methods
 * Developing a REST service
@@ -44,7 +44,7 @@ This page
 * User Creation Rest API
 * User Data Rest API
  
-** App Development **
+**App Development**
 
 * Creation and Usage of Common Functions
 * Fast Track Usage & Examples
@@ -57,16 +57,16 @@ This page
 * Usage of the map field
 * UI Service Methods
  
-** Marketing **
+**Marketing**
 
 * Integrating a third party SaaS application with Imona Cloud AppStore
  
-** Authorization **
+**Authorization**
 
 * Approval Mechanism and using it programmatically
 * Platform Authorizations
  
-** Platform Settings **
+**Platform Settings**
 
 * Adding a filter to the main table of an entity
 * Social Media Integration of Imona Applications
