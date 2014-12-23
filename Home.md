@@ -32,7 +32,7 @@
 * [[Usage of the map field|Usage-of-the-map-field]]
 * [[UI Service Methods|UI-Service-Methods]]
  
-**Marketing**
+**App Marketplace Integration**
 
 * [[Integrating a third party SaaS application with Imona Cloud AppStore|Integrating-a-third-party-SaaS-application-with-Imona-Cloud-AppStore]]
  
