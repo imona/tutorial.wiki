@@ -24,6 +24,8 @@ There are various methods available to developer, and you can access those metho
     getUsers(); // Returns the list of usernames of the organization. 
     getUserInfo(userId (String)); // Returns information for the user with the given id. 
     isPopup(); // Returns true if current window is popup.
+    
+***
 
     **APIs**
     asyncCall(backgroundFunction (String), uiFunction (String));
