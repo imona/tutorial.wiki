@@ -85,7 +85,7 @@ There are various methods available to developer, and you can access those metho
     sendEmailWithReportPDF(entityName (String), template (Object), data (List), fileName (String), to (String), subject (String), body (Object)); // Sends an e-mail to a recipient with specified subject and body text, adding a PDF file with the given name to the attachments which is created from the specified report template and using the given data 
     sendEmailWithReportPDF(templateName (String), data (List), fileName (String), to (String), subject (String), body (Object)); // Sends an e-mail to a recipient with specified subject and body text, adding a PDF file with the given name to the attachments which is created from the specified report template and using the given data. Note that report template must be uploaded to use this method 
     sendEmailWithReportPDF(templateName (String), data (List), params (Map), fileName (String), to (String), subject (String), body (Object)); // Sends an e-mail to a recipient with specified subject and body text, adding a PDF file with the given name to the attachments which is created from the specified report template and using the given data. Note that report template must be uploaded to use this method. 
-validateEmail(email (String)); // validateEmail(email (String)); // Validates a given string as a date.
+    validateEmail(email (String)); // validateEmail(email (String)); // Validates a given string as a date.
     
 ***
 
