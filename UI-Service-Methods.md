@@ -15,7 +15,7 @@ Of course, you have to be in **Edit Mode** in order to change the structure of a
 
 There are various methods available to developer, and you can access those methods by clicking **CTRL+SPACE**. For example;
 
-    **Accessing the Current Page Properties**
+    **ACCESSING THE CURRENT PAGE PROPERTIES**
     current //can access properties of the current page
     user  // you can access the logged in user
     organization  // you can access the current organization
@@ -46,17 +46,23 @@ There are various methods available to developer, and you can access those metho
     getOrgWebsiteUrl(); // Returns current organization's website URL.
     getPlatformBaseUrl(); // Returns the base url for the current platform. 
     getPlatformRestUrl(); // Returns the rest url for the current platform. 
+    
+***
 
-    **Algebra**
+    **ALGEBRA**
     convertToDouble(value (Object)); // Converts the given number or string to double. 
     formatCurrency(number (BigDecimal)); // Formats the currency value as text.
     spellCurrency(number (Number), currency (List), cent (List)); // Returns the spelling of the given currency. 
     spellNumber(number (Number)); // Returns the spelling of the given number.
+    
+***
 
-    **Confirmation Dialog**
+    **CONFIRMATION DIALOG**
     confirm(onAcceptServiceName (String), onRejectServiceName (String), languages (String[])); // Pops up a confirmation dialog to the user, proceeds with given confirm or reject service according to user's choice.
+    
+***
 
-    **Database Operations**
+    **DATABASE OPERATIONS**
     find(key (String), entityName (String)); // Finds and returns the given bean with the key on the given entity.
     deleteItem(item (Object)); // Deletes the given item(s) or record(s) from database. Note that in entity list  tables, deleted record remains on table unless table is refreshed.
     deleteSelectedItem(fieldName (String)); // Deletes the selected item in the given field. Field must be embeeded table. Note that deleteSelectedItem is a database operation and does not work for entity list tables.
@@ -64,8 +70,10 @@ There are various methods available to developer, and you can access those metho
     query(hql (String)); // Executes the given query for entity objects.
     query(hql (String), args (Object[])); // Executes the given query, substituting ?'s with actual parameters.
     query(hql (String), firstResult (Integer), maxResults (Integer), args (Object[])); // Executes the given query for entity objects.
+    
+***
 
-    **E-mail Operations**
+    **EMAIL OPERATIONS**
     getImapEmails(username (String), password (String), imapHost (String), markAsRead (boolean)); // Retrieves   unread emails from an inbox using given parameters.
     getImapEmails(username (String), password (String), imapHost (String), markAsRead (boolean), useSsl (boolean),  includeFile (boolean)); // Retrieves unread emails from an inbox using given parameters.
     getImapEmails(username (String), password (String), imapHost (String), markAsRead (boolean), useSsl   (boolean)); // Retrieves unread emails from an inbox using given parameters.
@@ -78,24 +86,30 @@ There are various methods available to developer, and you can access those metho
     sendEmailWithReportPDF(templateName (String), data (List), fileName (String), to (String), subject (String), body (Object)); // Sends an e-mail to a recipient with specified subject and body text, adding a PDF file with the given name to the attachments which is created from the specified report template and using the given data. Note that report template must be uploaded to use this method 
     sendEmailWithReportPDF(templateName (String), data (List), params (Map), fileName (String), to (String), subject (String), body (Object)); // Sends an e-mail to a recipient with specified subject and body text, adding a PDF file with the given name to the attachments which is created from the specified report template and using the given data. Note that report template must be uploaded to use this method. 
 validateEmail(email (String)); // validateEmail(email (String)); // Validates a given string as a date.
+    
+***
 
-    **Field Operations**
+    **FIELD OPERATIONS**
     getComponent(id (String)); // Returns component with given id / name. Various operations can be made on/for component after calling this method. Functions that are valid for the component can be displayed on suggestions      after calling the method.
     isVisible(fieldName (String)); // Returns true if given field is visible.
     setFocus(fieldName (String)); // Sets the focus on the target field. 
     setReadOnly(fieldName (String), readOnly (Boolean)); // Sets the target field as read-only or editable.
     getLatitude(); // Returns the current latitude. If the latitude cannot be accessed, returns null.
     getLongitude(); // Returns the current longitude. If the longitude cannot be accessed, returns null.
+    
+***
 
-    **Form Operations**
+    **FORM OPERATIONS**
     create(entityName (String)); // Creates a new object for the specified entity type. Object can be stored in a  variable. 
     configureForm(footerButtonsVisible (boolean), menubarVisible (boolean), breadCrumbVisible (boolean),     childrenVisible (boolean)); // Configure the visibility of certain form sections. All sections are visible as default.
     save(bean (Object)); // Saves the given entity.
     goBackToPreviousPage(); // Goes back to previous page.
     logout(); // Logs off the user.
     exportExcelReport(entityName (String), data (List), visibleColumns (List)); // Generates and downloads Excel  report filled with provided data, showing specified columns.
+    
+***
 
-    **Page Operations**
+    **PAGE OPERATIONS**
     openExternalPage(url (String)); // Opens the external page with the given URL in a new tab. 
     openExternalPage(url (String), width (int), height (int)); // Opens the external page with the given URL in a new tab with given size. 
     openForm(pageName (String)); // Opens form 
@@ -114,8 +128,10 @@ validateEmail(email (String)); // validateEmail(email (String)); // Validates a 
 openTable(pageName (String), constraints (String)); // Opens the given entity in a Popup Screen. 
     closePage(); // Closes current entity page.
     closePage(entityName (String)); // Closes given entity page.
+    
+***
 
-    **Prompting a Message to Screen**
+    **PROMPTING A MESSAGE TO SCREEN**
     tray(languages (String[])); // Displays a message in the system tray. 
     info("This is an info message" (String[])); // Displays an info message. 
     warn("This is warn message" (String[])); // Creates a warning message popup. 
@@ -123,13 +139,17 @@ openTable(pageName (String), constraints (String)); // Opens the given entity in
     error("This is an error message" (String[])); // Displays an error message. 
     log(message (String)); // Logs a message to developer logs
     debug(message (String)); // Prints the value of a given variable in a popup window.
+    
+***
 
-    **Scheduling Operations**
+    **SCHEDULING OPERATIONS**
     startScheduling(serviceName (String), input (Object), interval (String), startDate (Date), endDate (Date)); //     Starts scheduling for the given service. Note that service must be defined first. 
     stopScheduling(serviceName (String)); // Stops scheduling for the given service. 
     isScheduling(serviceName (String)); // Returns true if given service has a scheduled job.
+    
+***
 
-    **Table Operations**
+    **TABLE OPERATIONS**
     addItem(comboName (String), key (Object), languages (List)); // Adds the given item (key) to the target ComboBox or Radio Button. Note that this method only works for transient components.
     addTableItem(tableName (String), item (Object)); // Adds the given item to the target table.
     addListItem(constantGroupName (String), key (String), languages (List)); // Adds the given item (key) to the  target ComboBox or Radio Button. Note that this method only works for transient components.
@@ -138,8 +158,10 @@ openTable(pageName (String), constraints (String)); // Opens the given entity in
     removeItem(fieldName (String), item (Object)); // Removes the item(s) with the given id from the field with the given name. Field can be permanent or transient. Remove operation works on UI level for embedded  tables,doesn't effect database record. 
     removeSelectedItem(fieldName (String)); // Removes selected item(s) from the field with the given name. Field can be permanent or transient. Remove operation works on UI level for embedded tables, doesn't effect database record.
     removeAllItems(fieldName (String)); // Removes all items(s) from the field with the given name. Field can be permanent or transient. Remove operation works on UI level for embedded tables, doesn't effect database record.
+    
+***
 
-    **Task Management**
+    **TASK MANAGEMENT**
     task(name (String), description (String), assigneeId (String), dueDate (Date), priority (int)); // Creates a new task with given parameters. Returns the task id 
     taskForGroup(name (String), description (String), dueDate (Date), priority (Integer), assigneeGroup (String)); // Creates a new task with given parameters assigned to a group. Returns the task id. 
     taskForGroupWithAttachment(name (String), description (String), dueDate (Date), priority (Integer), assigneeGroup (String), bean (Object)); // .Creates a new task with given parameters assigned to a group. Given bean is added to the task as attachment. Returns the task id. 
