@@ -126,7 +126,7 @@ and you can play & learn with those methods to see how powerful they are. There 
 **Not only** pages can run services, but also **buttons** and **comboboxes** in a page can run a service. Simply right clicking on a button, you can define what action will be triggered when the button is clicked. Same as button, you can also right click on a combobox and define what action will be triggered when the combobox value is changed.       
   
 ### Opening a Report Page 
-    openReportPage('entityName', 'templateName', list)  
+    openReportPage(tabTitle (String), entityName (String), template (Object), data (List));  
 This method is used for opening a report page for a report template you have defined. The first parameter to this method takes the entity name. The second takes the name of the report template. The third parameter takes the data to be viewed by using the template. You can use the **query** method  for retrieving data to be used for the report.  
   
 **Example:**  
