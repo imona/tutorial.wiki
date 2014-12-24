@@ -125,7 +125,7 @@ There are various methods available to developer, and you can access those metho
     openReportPage(templateName (String), data (List)); // Opens the specified report template filled with the data provided. Report template must be created and uploaded to use this method.
     openReportPage(templateName (String), data (List), parameters (Map)); // Opens the specified report template filled with the data provided. Report template must be created and uploaded to use this method.
     openTable(pageName (String)); // Opens the given entity in a Popup Screen.
-openTable(pageName (String), constraints (String)); // Opens the given entity in a Popup Screen. 
+    openTable(pageName (String), constraints (String)); // Opens the given entity in a Popup Screen. 
     closePage(); // Closes current entity page.
     closePage(entityName (String)); // Closes given entity page.
     
