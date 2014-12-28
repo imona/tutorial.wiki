@@ -161,6 +161,11 @@ There are various methods available to developer, and you can access those metho
     
 ***
 
+    **RICH TABLE OPERATIONS**
+Check: [Rich Table API & Examples](https://github.com/imona/tutorial/wiki/Rich-Table-API-&-Examples)
+
+***
+
     **TASK MANAGEMENT**
     task(name (String), description (String), assigneeId (String), dueDate (Date), priority (int)); // Creates a new task with given parameters. Returns the task id 
     taskForGroup(name (String), description (String), dueDate (Date), priority (Integer), assigneeGroup (String)); // Creates a new task with given parameters assigned to a group. Returns the task id. 
