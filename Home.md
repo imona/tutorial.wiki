@@ -31,6 +31,7 @@
 * [[Usage of the file field to generate Jasper Reports|Usage-of-the-file-field-to-generate-Jasper-Reports]]
 * [[Usage of the map field|Usage-of-the-map-field]]
 * [[UI Service Methods|UI-Service-Methods]]
+* [[Rich Table API & Example|Rich-Table-API-&-Examples]]
  
 **App Marketplace Integration**
 
