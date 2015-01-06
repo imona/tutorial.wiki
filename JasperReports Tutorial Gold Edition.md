@@ -17,6 +17,6 @@ Also create a new dataset which table refers. Dataset should refer to entity lis
 You should follow the above explanations intuitively. You must have three entity.
  * a.File containing file field.
  * b.Main entity included in main module which has a entity list
- * c.The ingredients of entity list as an entity with e.g. name, surname fields
+ * c.The ingredients of entity list as an entity with e.g. name, surname fields  
 The code of the click button is as follow:
 "query("from 'file entity module name')[0].'the file name repr. on imona'
