@@ -62,6 +62,27 @@ There are various methods available to developer, and you can access those metho
     
 ***
 
+    ***DATE OPERATIONS***  
+    addDay(date (Date), amount (Integer)); // Adds the given amount of days to the given date and returns the new  date.
+    addMonth(date (Date), amount (Integer)); // Adds the given amount of months to the given date and returns the new date.
+    addYear(date (Date), amount (Integer)); // Adds the given amount of years to the given date and returns the new date.
+    daysBetween2Dates(date1 (Date), date2 (Date)); // Calculates the day number between two given dates.
+    daysInMonth(month (Integer), year (Integer)); // Returns the day number in a given month and year.
+    findMaxDate(dates (Date[])); // Returns the latest date of given two dates.
+    formatDate(datePattern, date); // Adds the given amount of days to the given date and returns the new date.
+    getDay(date (Date)); // Returns the day value of the month in the given date.
+    getMonth(date (Date)); // Returns the month value of the year in the given date.
+    getYear(date (Date)); // Returns the year value in the given date.
+    time(); // Returns the current time.
+    toDate(date (String)); // Returns a new date from the given string which is formatted as "dd.MM.yyyy".
+    toDate(date (String), datePattern (String)); //Returns a new date from the given string which is formatted as the given pattern.
+    toDateFromEpoch(epoch (long)); // Returns a new date from the given epoch date which is a number.
+    toDateFromTimestamp(timestamp (long)); // Returns a new date from the given timestamp (milliseconds since epoch) which is a number.
+    today(); // Returns the current date.
+    validateAGivenDate(dateString (String)); // Validates a given string as a date.
+
+***
+
     **DATABASE OPERATIONS**
     find(key (String), entityName (String)); // Finds and returns the given bean with the key on the given entity.
     deleteItem(item (Object)); // Deletes the given item(s) or record(s) from database. Note that in entity list  tables, deleted record remains on table unless table is refreshed.
