@@ -8,6 +8,6 @@ https://github.com/imona/tutorial/tree/master/Report%20Application%20%26%20File%
 4. Close the tab, open "Entity" screen, fill the fields and click on buttons to observe the behaviour. One button uses the report defined in application, the other one uses the report in the file field on settings entity.
 
 Sample MVEL Script:
-var temp = query("from raporlar")[0];
-var file = temp.rapor;
-openReportPage("Main Report", "proposal", file, [current]);
+* var temp = query("from raporlar")[0];
+* var file = temp.rapor;
+* openReportPage("Main Report", "proposal", file, [current]);
