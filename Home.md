@@ -28,11 +28,14 @@
 * [[How to: RESTful web service calls|How-to-make-RESTful-web-service-calls]]  
 * [[Field Usage: List/ListItem|List-typed-field-usage]]
 * [[Field Usage: Radio Button Group|Usage-of-Radio-Button-Group]]
-* [[Field Usage: File field to generate Jasper Reports|Usage-of-the-file-field-to-generate-Jasper-Reports]]
 * [[Field Usage: Openstreet Maps field|Usage-of-the-map-field]]
 * [[Field Usage: Rich Table API|Rich-Table-API-&-Examples]]  
 
 * [[UI Service Methods|UI-Service-Methods]]
+
+**Report Generation**
+* [[Field Usage: File field to generate Jasper Reports|JasperReports-Tutorial-Gold-Edition]]  
+
 
 **App Marketplace Integration**
 
