@@ -24,7 +24,6 @@
 * [[How to: Common Functions|Creation-and-Usage-of-Common-Functions]]
 * [[How to: Fast Track|Fast-Track-Usage-&-Examples]]
 * [[How to: Hidden Attributes of Entity Records|Hidden-Attributes-of-Entity-Records-in-ImonaCloud-Platform]]
-* [[How to: Build Reports using JasperReports|How-to-Build-Reports-using-JasperReports]]
 * [[How to: RESTful web service calls|How-to-make-RESTful-web-service-calls]]  
 * [[Field Usage: List/ListItem|List-typed-field-usage]]
 * [[Field Usage: Radio Button Group|Usage-of-Radio-Button-Group]]
@@ -34,8 +33,8 @@
 * [[UI Service Methods|UI-Service-Methods]]
 
 **Report Generation**
-* [[Field Usage: File field to generate Jasper Reports|JasperReports-Tutorial-Gold-Edition]]  
-
+* [[How to configure Jasper Reports for report generation|JasperReports-Tutorial-Gold-Edition]]  
+* [[Field Usage: How to use file field to generate Jasper Reports|Usage-of-the-file-field-to-generate-Jasper-Reports]]
 
 **App Marketplace Integration**
 
