@@ -69,6 +69,8 @@ There are various methods available to developer, and you can access those metho
     daysInMonth(month (Integer), year (Integer)); // Returns the day number in a given month and year.
     findMaxDate(dates (Date[])); // Returns the latest date of given two dates.
     formatDate(datePattern, date); // Adds the given amount of days to the given date and returns the new date.
+    **Example:** var zk = today();
+    formatDate("dd.MM.yyyy", zk);
     getDay(date (Date)); // Returns the day value of the month in the given date.
     getMonth(date (Date)); // Returns the month value of the year in the given date.
     getYear(date (Date)); // Returns the year value in the given date.
