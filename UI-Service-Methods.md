@@ -14,7 +14,7 @@ The beauty in here is, you can write any service you want into these actions. Fo
 Of course, you have to be in **Edit Mode** in order to change the structure of an entity page. *(and yes, you are changing the structure when you add an action to the page)* After getting into the edit mode *(click edit layout button in Developer Tools tab)*, *right click* on an empty area of the entity page will show you couple of options to choose and if you look closely, there is a **Services** option at there. Thus, you can click one of the *onLoad*, *onEdit*, *onSubmit*, *onAdd* option and you will be welcomed with a service script editor.
 
 There are various methods available to developer, and you can access those methods by clicking **CTRL+SPACE**. For example;
-    (Usage examples marked with asteriks,you can find the related example at the end of section block)
+    **(Usage examples marked with asteriks,you can find the related example at the end of section block)**
 ***
     **ACCESSING THE CURRENT PAGE PROPERTIES**
     current //can access properties of the current page
