@@ -83,7 +83,8 @@ There are various methods available to developer, and you can access those metho
     validateAGivenDate(dateString (String)); // Validates a given string as a date.
 
 ***
-**Examples**: var zk = today(); 
+**Examples**: 
+    var zk = today(); 
     formatDate("dd.MM.yyyy", zk);
 
     **DATABASE OPERATIONS**
