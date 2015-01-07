@@ -84,7 +84,7 @@ There are various methods available to developer, and you can access those metho
 
 ***
 **Examples**:
-var zk = today();
+var zk = today();  
 formatDate("dd.MM.yyyy", zk);
 
     **DATABASE OPERATIONS**
