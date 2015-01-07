@@ -56,7 +56,7 @@ There are various methods available to developer, and you can access those metho
     spellNumber(number (Number)); // Returns the spelling of the given number.
     
 ***
-
+***
     **CONFIRMATION DIALOG**
     confirm(onAcceptServiceName (String), onRejectServiceName (String), languages (String[])); // Pops up a confirmation dialog to the user, proceeds with given confirm or reject service according to user's choice.
     
