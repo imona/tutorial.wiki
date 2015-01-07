@@ -47,10 +47,15 @@ There are various methods available to developer, and you can access those metho
     getPlatformBaseUrl(); // Returns the base url for the current platform. 
     getPlatformRestUrl(); // Returns the rest url for the current platform. 
     
-***
 
     **ALGEBRA**
-    convertToDouble(value (Object)); // Converts the given number or string to double. 
+    
+*** 
+'convertToDouble(value (Object));'  
+Converts the given number or string to double.
+*** 
+***
+
     formatCurrency(number (BigDecimal)); // Formats the currency value as text.
     spellCurrency(number (Number), currency (List), cent (List)); // Returns the spelling of the given currency. 
     spellNumber(number (Number)); // Returns the spelling of the given number.
