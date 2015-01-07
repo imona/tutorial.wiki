@@ -49,7 +49,7 @@ There are various methods available to developer, and you can access those metho
     
 ***
     **ALGEBRA**
-```convertToDouble(value (Object));```
+    convertToDouble(value (Object));
     Converts the given number or string to double.  
     formatCurrency(number (BigDecimal)); // Formats the currency value as text.
     spellCurrency(number (Number), currency (List), cent (List)); // Returns the spelling of the given currency. 
