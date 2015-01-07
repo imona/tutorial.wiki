@@ -84,8 +84,11 @@ There are various methods available to developer, and you can access those metho
 
 ***
 **Examples**:
-var zk = today();  
-formatDate("dd.MM.yyyy", zk);
+
+**var zk = today();  
+formatDate("dd.MM.yyyy", zk);**  
+_In order to receive required values from this format, we can use simple method;  
+**formatDate("dd.MM.yyyy", date);** where "date" is the Date Object._
 
     **DATABASE OPERATIONS**
     find(key (String), entityName (String)); // Finds and returns the given bean with the key on the given entity.
