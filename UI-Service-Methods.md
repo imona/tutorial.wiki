@@ -84,10 +84,8 @@ There are various methods available to developer, and you can access those metho
 
 ***
 **Examples**:
-
-
-    var zk = today(); 
-    formatDate("dd.MM.yyyy", zk);
+var zk = today(); 
+formatDate("dd.MM.yyyy", zk);
 
     **DATABASE OPERATIONS**
     find(key (String), entityName (String)); // Finds and returns the given bean with the key on the given entity.
