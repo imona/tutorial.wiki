@@ -15,7 +15,7 @@ Of course, you have to be in **Edit Mode** in order to change the structure of a
 
 There are various methods available to developer, and you can access those methods by clicking **CTRL+SPACE**. For example;
 ***
-    **(Usage examples marked with asteriks,you can find the related example at the end of section block)**
+    *Note: Usage examples marked with asteriks,you can find the related example at the end of section block*
 ***
     **ACCESSING THE CURRENT PAGE PROPERTIES**
     current //can access properties of the current page
