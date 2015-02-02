@@ -1,7 +1,9 @@
 # How to: Filtering Query Results
 
-***
+
 Using a single or multiple filter fields, before the query is requested, will dramatically enhance the speed of your application in which result view will be delievered. Doing such is a simple experience once getting used to with several steps. Before building a large cluster of query script, remember to start with something small.
+
+***
 
 So to speak, making a filtered query should start with a basic query;
 ```
