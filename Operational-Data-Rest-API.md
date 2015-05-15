@@ -65,8 +65,9 @@ Response example:
 ----------
 ### Fetch Image Service
   
-**Service URL:** /rest/images/{appShortName}/{entityName}/{termName}?id={id}  
+**Service URL:** /rest/imageService/{appShortName}/{entityName}/{termName}/id/resim  
 **Method:** GET  
+**Sample:** https://www.imona.com/platform/rest/imageService/imona/drapp/kullanici/1/resim
 **Description:** Returns the image that is contained in the specified term of the specified entity for the record with id provided as the query parameter. A JSON object with a single property named `bytes` is returned, which holds the image data as a byte array in it.  
   
 
