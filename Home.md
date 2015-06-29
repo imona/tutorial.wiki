@@ -4,6 +4,7 @@
 
 * [[Backend Service Methods|Backend-Service-Methods]]
 * [[Developing a REST service|Developing-a-REST-service]]
+* [[Appstore App API|Appstore-App-API]]
 * [[App Script API|App-Script-API]]
 * [[Chart Rest API|Chart-Rest-API]]
 * [[Login Rest API|Login-Rest-API]]
