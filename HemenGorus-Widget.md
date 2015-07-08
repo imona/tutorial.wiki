@@ -8,7 +8,7 @@ Visit hemengorus.com and find your page.
 ### Full Screen Widget
 Required CSS File
 ```sh
-    <link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
+<link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
 ```
 Required JS File
 ```sh
@@ -37,7 +37,7 @@ Trigger Buttons
 ### Slide Left Widget
 Required CSS File
 ```sh
-    <link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
+<link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
 ```
 Required JS File
 ```sh
@@ -46,14 +46,14 @@ Required JS File
 Add The Following Snippet Code
 ```sh
 <div class="hemengorusSlideLeftDiv" style="left: -664px;">
-        <iframe id="hemengorusSlideIframe" width="648" height="640" frameborder="0" src="http://www.hemengorus.com/klinik#/pakua" scrolling="yes"></iframe>
-        <div class="footer" style="width: 650px;">
-            <div style="text-align: center;">
-                <small class="copyright">Powered by <a href="//hemengorus.com" target="_blank">hemengorus.com</a>
-                </small>
-            </div>
+    <iframe id="hemengorusSlideIframe" width="648" height="640" frameborder="0" src="http://www.hemengorus.com/klinik#/pakua" scrolling="yes"></iframe>
+    <div class="footer" style="width: 650px;">
+        <div style="text-align: center;">
+            <small class="copyright">Powered by <a href="//hemengorus.com" target="_blank">hemengorus.com</a>
+            </small>
         </div>
     </div>
+</div>
 ```
 Trigger Buttons
 ```sh
