@@ -1,3 +1,10 @@
+### Define iFrame Url 
+It can be a doctor,clinic or category url.  
+Visit hemengorus.com and find your page.
+* http://www.hemengorus.com/doktor#/dr-mehmet-gungor-2
+* http://www.doctorpol.com/klinik#/pakua
+* http://www.doctorpol.com/kategori#/aracikurum
+
 ### Full Screen Widget
 Required CSS File
 ```sh
@@ -12,7 +19,14 @@ Add The Following Snippet Code
 <div id="hemengorusMainDiv">
     <button type="button" class="close">×</button>
     <iframe id="hemengorusIframe" width="648" height="640" frameborder="0" src="http://www.hemengorus.com/" scrolling="yes"></iframe>
+    <div class="footer">
+        <div style="text-align: center;">
+            <small class="copyright">Powered by <a href="//hemengorus.com" target="_blank">hemengorus.com</a>
+            </small>
+        </div>
+    </div>
 </div>
+
 ```
 Trigger Buttons
 ```sh
@@ -32,8 +46,14 @@ Required JS File
 Add The Following Snippet Code
 ```sh
 <div class="hemengorusSlideLeftDiv" style="left: -664px;">
-    <iframe width="648" height="640" frameborder="0" src="http://hemengorus.com/" scrolling="yes"></iframe>
-</div>
+        <iframe id="hemengorusSlideIframe" width="648" height="640" frameborder="0" src="http://www.hemengorus.com/klinik#/pakua" scrolling="yes"></iframe>
+        <div class="footer" style="width: 650px;">
+            <div style="text-align: center;">
+                <small class="copyright">Powered by <a href="//hemengorus.com" target="_blank">hemengorus.com</a>
+                </small>
+            </div>
+        </div>
+    </div>
 ```
 Trigger Buttons
 ```sh
