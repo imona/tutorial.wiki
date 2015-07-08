@@ -2,10 +2,10 @@
 It can be a doctor,clinic or category url.  
 Visit hemengorus.com and find your page.
 * http://www.hemengorus.com/doktor#/dr-mehmet-gungor-2
-* http://www.doctorpol.com/klinik#/pakua
-* http://www.doctorpol.com/kategori#/aracikurum
+* http://www.hemengorus.com/klinik#/pakua
+* http://www.hemengorus.com/kategori#/aracikurum
 
-### Full Screen Widget
+### Full Screen Widget [Demo](http://hemengorus.com/widget)
 Required CSS File
 ```sh
 <link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
@@ -34,7 +34,7 @@ Trigger Buttons
 <button id="hemengorus">Hemen Görüş</button>
 ```
 
-### Slide Left Widget
+### Slide Left Widget [Demo](http://hemengorus.com/widget2)
 Required CSS File
 ```sh
 <link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
