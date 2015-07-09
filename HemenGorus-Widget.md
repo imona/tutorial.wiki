@@ -1,10 +1,10 @@
 ### Find the URL link you want to display in the widget 
 Url can refer a doctor, clinic or category page.  
-Visit hemengorus.com and find your page url.  
-**Do not use 'www' in url**
-* http://hemengorus.com/doktor#/dr-mehmet-gungor-2 (Doctor Profile Page Url)
-* http://hemengorus.com/klinik#/pakua (Clinic Page Url)
-* http://hemengorus.com/kategori#/aracikurum (Category Page Url)
+Visit hemengorus.com and find your page URL.  
+**Below are some examples of page URLs, note that you shouldn't use 'www' in URL**
+* http://hemengorus.com/doktor#/dr-mehmet-gungor-2 (Doctor Profile Page URL)
+* http://hemengorus.com/klinik#/pakua (Clinic Page URL)
+* http://hemengorus.com/kategori#/aracikurum (Category Page URL)
 
 ###How to Setup Full Screen Hemen Görüş Widget
 1- Add Required CSS File
