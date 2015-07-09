@@ -14,11 +14,11 @@ Visit hemengorus.com and find your page url.
 ```sh
 <script src="http://www.hemengorus.com/resources/js/widget.js"></script>
 ```
-3- Add The Following Snippet Code in body
+3- Add The Following Snippet Code in body and put your url to <iframe src="YOUR_IFRAME_URL"></iframe>
 ```sh
 <div id="hemengorusMainDiv">
     <button type="button" class="close">×</button>
-    <iframe id="hemengorusIframe" width="648" height="640" frameborder="0" src="YOUR_IFRAME_URL" scrolling="yes"></iframe>
+    <iframe id="hemengorusIframe" src="YOUR_IFRAME_URL" width="648" height="640" frameborder="0" scrolling="yes"></iframe>
     <div class="footer">
         <div style="text-align: center;">
             <small class="copyright">Powered by <a href="//hemengorus.com" target="_blank">hemengorus.com</a>
@@ -43,10 +43,10 @@ Visit hemengorus.com and find your page url.
 ```sh
 <script src="http://www.hemengorus.com/resources/js/widget.js"></script>
 ```
-3- Add The Following Snippet Code in body
+3- Add The Following Snippet Code in body and put your url to <iframe src="YOUR_IFRAME_URL"></iframe>
 ```sh
 <div class="hemengorusSlideLeftDiv" style="left: -664px;">
-    <iframe id="hemengorusSlideIframe" width="648" height="640" frameborder="0" src="YOUR_IFRAME_URL" scrolling="yes"></iframe>
+    <iframe id="hemengorusSlideIframe" src="YOUR_IFRAME_URL"  width="648" height="640" frameborder="0" scrolling="yes"></iframe>
     <div class="footer" style="width: 650px;">
         <div style="text-align: center;">
             <small class="copyright">Powered by <a href="//hemengorus.com" target="_blank">hemengorus.com</a>
