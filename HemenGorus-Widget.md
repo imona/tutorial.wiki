@@ -5,16 +5,16 @@ Visit hemengorus.com and find your page.
 * http://www.hemengorus.com/klinik#/pakua
 * http://www.hemengorus.com/kategori#/aracikurum
 
-### Full Screen Widget [Demo](http://hemengorus.com/widget)
-Required CSS File
+###How to Setup Full Screen Hemen Görüş Widget
+1- Add Required CSS File
 ```sh
 <link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
 ```
-Required JS File
+2- Add Required JS File
 ```sh
 <script src="http://www.hemengorus.com/resources/js/widget.js"></script>
 ```
-Add The Following Snippet Code
+3- Add The Following Snippet Code in body
 ```sh
 <div id="hemengorusMainDiv">
     <button type="button" class="close">×</button>
@@ -28,22 +28,22 @@ Add The Following Snippet Code
 </div>
 
 ```
-Trigger Buttons
+4- Add Button to Trigger Widget (it can be a link or a button)
 ```sh
 <a href="#hemengorus">Hemen Görüş</a>
 <button id="hemengorus">Hemen Görüş</button>
 ```
-
-### Slide Left Widget [Demo](http://hemengorus.com/widget2)
-Required CSS File
+[See Live Demo](http://hemengorus.com/widget)
+### How to Setup Slide Left Widget
+1- Add Required CSS File
 ```sh
 <link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
 ```
-Required JS File
+2- Add Required JS File
 ```sh
 <script src="http://www.hemengorus.com/resources/js/widget.js"></script>
 ```
-Add The Following Snippet Code
+3- Add The Following Snippet Code in body
 ```sh
 <div class="hemengorusSlideLeftDiv" style="left: -664px;">
     <iframe id="hemengorusSlideIframe" width="648" height="640" frameborder="0" src="http://www.hemengorus.com/klinik#/pakua" scrolling="yes"></iframe>
@@ -55,7 +55,8 @@ Add The Following Snippet Code
     </div>
 </div>
 ```
-Trigger Buttons
+4- Add Button to Trigger Widget
 ```sh
 <button class="randevuBtn" onclick="slideLeftWidget(this)"></button>
 ```
+[See Live Demo](http://hemengorus.com/widget2)
