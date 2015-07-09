@@ -14,7 +14,7 @@ Visit hemengorus.com and find your page url.
 ```sh
 <script src="http://www.hemengorus.com/resources/js/widget.js"></script>
 ```
-3- Add The Following Snippet Code in body and put your url to ``` <iframe src="YOUR_IFRAME_URL"></iframe> ```
+3- Add The Following Snippet Code in body and put your url to ```<iframe src="YOUR_IFRAME_URL">```
 ```sh
 <div id="hemengorusMainDiv">
     <button type="button" class="close">×</button>
@@ -43,7 +43,7 @@ Visit hemengorus.com and find your page url.
 ```sh
 <script src="http://www.hemengorus.com/resources/js/widget.js"></script>
 ```
-3- Add The Following Snippet Code in body and put your url to ``` <iframe src="YOUR_IFRAME_URL"></iframe> ```
+3- Add The Following Snippet Code in body and put your url to ``` <iframe src="YOUR_IFRAME_URL">```
 ```sh
 <div class="hemengorusSlideLeftDiv" style="left: -664px;">
     <iframe id="hemengorusSlideIframe" src="YOUR_IFRAME_URL"  width="648" height="640" frameborder="0" scrolling="yes"></iframe>
