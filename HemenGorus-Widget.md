@@ -1,18 +1,19 @@
 ### Define iFrame Url 
 Url can be refer a doctor,clinic or category page.  
-Visit hemengorus.com and find your page url.
-* http://www.hemengorus.com/doktor#/dr-mehmet-gungor-2 (Doctor Profile Page Url)
-* http://www.hemengorus.com/klinik#/pakua (Clinic Page Url)
-* http://www.hemengorus.com/kategori#/aracikurum (Category Page Url)
+Visit hemengorus.com and find your page url.  
+**Do not use 'www' in url**
+* http://hemengorus.com/doktor#/dr-mehmet-gungor-2 (Doctor Profile Page Url)
+* http://hemengorus.com/klinik#/pakua (Clinic Page Url)
+* http://hemengorus.com/kategori#/aracikurum (Category Page Url)
 
 ###How to Setup Full Screen Hemen Görüş Widget
 1- Add Required CSS File
 ```sh
-<link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
+<link href="http://hemengorus.com/resources/css/widget-1.0.1.css" rel="stylesheet">
 ```
 2- Add Required JS File
 ```sh
-<script src="http://www.hemengorus.com/resources/js/widget.js"></script>
+<script src="http://hemengorus.com/resources/js/widget.js"></script>
 ```
 3- Add The Following Snippet Code in body and put your url to ```<iframe src="YOUR_IFRAME_URL">```
 ```sh
@@ -37,11 +38,11 @@ Visit hemengorus.com and find your page url.
 ### How to Setup Slide Left Hemen Görüş Widget
 1- Add Required CSS File
 ```sh
-<link href="http://www.hemengorus.com/resources/css/widget.css" rel="stylesheet">
+<link href="http://hemengorus.com/resources/css/widget-1.0.1.css" rel="stylesheet">
 ```
 2- Add Required JS File
 ```sh
-<script src="http://www.hemengorus.com/resources/js/widget.js"></script>
+<script src="http://hemengorus.com/resources/js/widget.js"></script>
 ```
 3- Add The Following Snippet Code in body and put your url to ``` <iframe src="YOUR_IFRAME_URL">```
 ```sh
