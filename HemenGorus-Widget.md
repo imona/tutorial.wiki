@@ -1,5 +1,5 @@
 ### Define iFrame Url 
-Url can be a doctor,clinic or category page.  
+Url can be refer a doctor,clinic or category page.  
 Visit hemengorus.com and find your page url.
 * http://www.hemengorus.com/doktor#/dr-mehmet-gungor-2 (Doctor Profile Page Url)
 * http://www.hemengorus.com/klinik#/pakua (Clinic Page Url)
