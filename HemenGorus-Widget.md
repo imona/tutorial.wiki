@@ -1,5 +1,5 @@
-### Define iFrame Url 
-Url can be refer a doctor,clinic or category page.  
+### Find the URL link you want to display in the widget 
+Url can refer a doctor, clinic or category page.  
 Visit hemengorus.com and find your page url.  
 **Do not use 'www' in url**
 * http://hemengorus.com/doktor#/dr-mehmet-gungor-2 (Doctor Profile Page Url)
