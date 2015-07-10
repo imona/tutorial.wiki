@@ -42,7 +42,7 @@ Visit hemengorus.com and find your page URL.
 ```
 2- Add Required JS File
 ```sh
-<script src="http://hemengorus.com/resources/js/widget.js"></script>
+<script src="http://hemengorus.com/resources/js/widget-1.0.1.js"></script>
 ```
 3- Add The Following Snippet Code in body and put your url to ``` <iframe src="YOUR_IFRAME_URL">```
 ```sh
