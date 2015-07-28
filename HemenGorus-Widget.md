@@ -1,5 +1,5 @@
 ### Find the URL link you want to display in the widget 
-Url can refer a doctor, clinic or category page.  
+Url can refer to a doctor, clinic or a category page.  
 Visit hemengorus.com and find your page URL.  
 **Below are some examples of page URLs, note that you shouldn't use 'www' in URL**
 * http://hemengorus.com/doktor#/dr-mehmet-gungor-2 (Doctor Profile Page URL)
