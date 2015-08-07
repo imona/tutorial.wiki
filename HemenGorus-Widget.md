@@ -2,9 +2,9 @@
 Url can refer to a doctor, clinic or a category page.  
 Visit hemengorus.com and find your page URL.  
 **Below are some examples of page URLs, note that you shouldn't use 'www' in URL**
-* http://hemengorus.com/doktor#/dr-mehmet-gungor-2 (Doctor Profile Page URL)
-* http://hemengorus.com/klinik#/pakua (Clinic Page URL)
-* http://hemengorus.com/kategori#/aracikurum (Category Page URL)
+* http://hemengorus.com/doktor/dr-mehmet-gungor-2 (Doctor Profile Page URL)
+* http://hemengorus.com/klinik/pakua (Clinic Page URL)
+* http://hemengorus.com/kategori/aracikurum (Category Page URL)
 
 ###How to Setup Full Screen Hemen Görüş Widget
 1- Add Required CSS File
@@ -60,4 +60,4 @@ Visit hemengorus.com and find your page URL.
 ```sh
 <button class="randevuBtn" onclick="slideLeftWidget(this)"></button>
 ```
-[See Live Demo Slide Left Hemen Görüş Widget](http://hemengorus.com/widget2)
+[See Live Demo Slide Left Hemen Görüş Widget](http://hemengorus.com/aracikurum)
