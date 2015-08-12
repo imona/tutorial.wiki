@@ -2,7 +2,7 @@
 
 **Uygulamalar**
 
-* [[Ticari Paket|HemenGorus-Widget]]
+* [[Ticari Paket|Ticari-Paket]]
   
 **HemenGorus Widget Tutorial**
 
