@@ -5,6 +5,7 @@ Visit hemengorus.com and find your page URL.
 * http://hemengorus.com/doktor/dr-mehmet-gungor-2 (Doctor Profile Page URL)
 * http://hemengorus.com/klinik/pakua (Clinic Page URL)
 * http://hemengorus.com/kategori/aracikurum (Category Page URL)
+* http://hemengorus.com/paketler/guze-merhaba-diyet (Package Page URL)
 
 ###How to Setup Full Screen Hemen Görüş Widget
 1- Add Required CSS File
