@@ -19,7 +19,7 @@ Visit hemengorus.com and find your page URL.
 ```sh
 <div id="hemengorusMainDiv">
     <button type="button" class="close">×</button>
-    <iframe id="hemengorusIframe" src="YOUR_IFRAME_URL" width="648" height="640" frameborder="0" scrolling="yes"></iframe>
+    <iframe id="hemengorusIframe" src="YOUR_IFRAME_URL" width="648" height="640" frameborder="0" scrolling="yes" allowFullScreen="true"></iframe>
     <div class="footer">
         <div style="text-align: center;">
             <small class="copyright">Powered by <a href="//hemengorus.com" target="_blank">hemengorus.com</a>
@@ -47,7 +47,7 @@ Visit hemengorus.com and find your page URL.
 3- Add The Following Snippet Code in body and put your url to ``` <iframe src="YOUR_IFRAME_URL">```
 ```sh
 <div class="hemengorusSlideLeftDiv" style="left: -664px;">
-    <iframe id="hemengorusSlideIframe" src="YOUR_IFRAME_URL"  width="648" height="640" frameborder="0" scrolling="yes"></iframe>
+    <iframe id="hemengorusSlideIframe" src="YOUR_IFRAME_URL"  width="648" height="640" frameborder="0" scrolling="yes" allowFullScreen="true"></iframe>
     <div class="footer" style="width: 650px;">
         <div style="text-align: center;">
             <small class="copyright">Powered by <a href="//hemengorus.com" target="_blank">hemengorus.com</a>
