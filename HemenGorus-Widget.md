@@ -1,20 +1,19 @@
 ### Find the URL link you want to display in the widget 
 Url can refer to a doctor, clinic or a category page.  
 Visit hemengorus.com and find your page URL.  
-**Below are some examples of page URLs, note that you shouldn't use 'www' in URL**
-* http://hemengorus.com/doktor/dr-mehmet-gungor-2 (Doctor Profile Page URL)
-* http://hemengorus.com/klinik/pakua (Clinic Page URL)
-* http://hemengorus.com/kategori/aracikurum (Category Page URL)
-* http://hemengorus.com/paketler/guze-merhaba-diyet (Package Page URL)
+* https://www.hemengorus.com/doktor/dr-mehmet-gungor-2 (Doctor Profile Page URL)
+* https://www.hemengorus.com/klinik/pakua (Clinic Page URL)
+* https://www.hemengorus.com/kategori/aracikurum (Category Page URL)
+* https://www.hemengorus.com/paketler/guze-merhaba-diyet (Package Page URL)
 
 ###How to Setup Full Screen Hemen Görüş Widget
 1- Add Required CSS File
 ```sh
-<link href="http://hemengorus.com/css/widget-1.0.4.css" rel="stylesheet">
+<link href="https://www.hemengorus.com/css/widget-1.0.4.css" rel="stylesheet">
 ```
 2- Add Required JS File
 ```sh
-<script src="http://hemengorus.com/js/widget-1.0.4.js"></script>
+<script src="https://www.hemengorus.com/js/widget-1.0.6.js"></script>
 ```
 3- Add The Following Snippet Code in body and put your url to ```<iframe src="YOUR_IFRAME_URL">```
 ```sh
@@ -35,15 +34,15 @@ Visit hemengorus.com and find your page URL.
 <a href="#hemengorus">Hemen Görüş</a>
 <button id="hemengorus">Hemen Görüş</button>
 ```
-[See Live Demo Full Screen Hemen Görüş Widget](http://hemengorus.com/widget)
+[See Live Demo Full Screen Hemen Görüş Widget](https://www.hemengorus.com/widget)
 ### How to Setup Slide Left Hemen Görüş Widget
 1- Add Required CSS File
 ```sh
-<link href="http://hemengorus.com/resources/css/widget-1.0.4.css" rel="stylesheet">
+<link href="https://www.hemengorus.com/css/widget-1.0.4.css" rel="stylesheet">
 ```
 2- Add Required JS File
 ```sh
-<script src="http://hemengorus.com/resources/js/widget-1.0.4.js"></script>
+<script src="https://www.hemengorus.com/js/widget-1.0.6.js"></script>
 ```
 3- Add The Following Snippet Code in body and put your url to ``` <iframe src="YOUR_IFRAME_URL">```
 ```sh
@@ -61,4 +60,4 @@ Visit hemengorus.com and find your page URL.
 ```sh
 <button class="randevuBtn" onclick="slideLeftWidget(this)"></button>
 ```
-[See Live Demo Slide Left Hemen Görüş Widget](http://hemengorus.com/aracikurum)
+[See Live Demo Slide Left Hemen Görüş Widget](https://www.hemengorus.com/aracikurum)
