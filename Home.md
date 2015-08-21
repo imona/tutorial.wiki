@@ -34,7 +34,7 @@
 * [[How to: Fast Track|Fast-Track-Usage-&-Examples]]
 * [[How to: Hidden Attributes of Entity Records|Hidden-Attributes-of-Entity-Records-in-ImonaCloud-Platform]]
 * [[How to: RESTful web service calls|How-to-make-RESTful-web-service-calls]]  
-* [[How to: File download via REST|How-to-make-RESTful-web-service-calls]]  
+* [[How to: File download via REST|File-download-via-REST]]  
 * [[How to: Filtering Query Results|Filtering-Query-Results]]
 * [[Field Usage: List/ListItem|List-typed-field-usage]]
 * [[Field Usage: Radio Button Group|Usage-of-Radio-Button-Group]]
