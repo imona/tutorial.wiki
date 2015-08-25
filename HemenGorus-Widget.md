@@ -1,4 +1,4 @@
-### Find the URL link you want to display in the widget 
+### Finds the URL link you want to display in the widget 
 Url can refer to a doctor, clinic or a category page.  
 Visit hemengorus.com and find your page URL.  
 * https://www.hemengorus.com/doktor/dr-mehmet-gungor-2 (Doctor Profile Page URL)
