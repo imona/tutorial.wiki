@@ -9,11 +9,11 @@ Visit hemengorus.com and find your page URL.
 ###How to Setup Full Screen Hemen Görüş Widget
 1- Add Required CSS File
 ```sh
-<link href="https://www.hemengorus.com/css/widget-1.0.4.css" rel="stylesheet">
+<link href="https://www.hemengorus.com/css/widget-1.0.7.css" rel="stylesheet">
 ```
 2- Add Required JS File
 ```sh
-<script src="https://www.hemengorus.com/js/widget-1.0.6.js"></script>
+<script src="https://www.hemengorus.com/js/widget-1.0.7.js"></script>
 ```
 3- Add The Following Snippet Code in body and put your url to ```<iframe src="YOUR_IFRAME_URL">```
 ```sh
@@ -38,11 +38,11 @@ Visit hemengorus.com and find your page URL.
 ### How to Setup Slide Left Hemen Görüş Widget
 1- Add Required CSS File
 ```sh
-<link href="https://www.hemengorus.com/css/widget-1.0.4.css" rel="stylesheet">
+<link href="https://www.hemengorus.com/css/widget-1.0.7.css" rel="stylesheet">
 ```
 2- Add Required JS File
 ```sh
-<script src="https://www.hemengorus.com/js/widget-1.0.6.js"></script>
+<script src="https://www.hemengorus.com/js/widget-1.0.7.js"></script>
 ```
 3- Add The Following Snippet Code in body and put your url to ``` <iframe src="YOUR_IFRAME_URL">```
 ```sh
