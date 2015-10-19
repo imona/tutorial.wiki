@@ -6,6 +6,17 @@ Visit hemengorus.com and find your page URL.
 * https://www.hemengorus.com/kategori/aracikurum (Category Page URL)
 * https://www.hemengorus.com/paketler/guze-merhaba-diyet (Package Page URL)
 
+### How to send user information to widget
+
+Add this script to onload of your page that contains the widget.
+```sh
+<script>
+	window.onload = function(){
+		sendUserInfo("user_name","user_surname","user_email","user-phone");
+	}
+</script>
+```
+
 ###How to Setup Full Screen Hemen Görüş Widget
 1- Add Required CSS File
 ```sh
