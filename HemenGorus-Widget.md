@@ -20,7 +20,7 @@ Add this script to onload of your page that contains the widget.
 ###How to Setup Full Screen Hemen Görüş Widget
 1- Add Required CSS File
 ```sh
-<link href="https://www.hemengorus.com/css/widget-1.0.7.css" rel="stylesheet">
+<link href="https://www.hemengorus.com/css/widget-1.0.8.css" rel="stylesheet">
 ```
 2- Add Required JS File
 ```sh
@@ -42,14 +42,14 @@ Add this script to onload of your page that contains the widget.
 ```
 4- Add Button to Trigger Widget (it can be a link or a button)
 ```sh
-<a href="#hemengorus">Hemen Görüş</a>
+<a id="hemengorus">Hemen Görüş</a>
 <button id="hemengorus">Hemen Görüş</button>
 ```
 [See Live Demo Full Screen Hemen Görüş Widget](https://www.hemengorus.com/widget)
 ### How to Setup Slide Left Hemen Görüş Widget
 1- Add Required CSS File
 ```sh
-<link href="https://www.hemengorus.com/css/widget-1.0.7.css" rel="stylesheet">
+<link href="https://www.hemengorus.com/css/widget-1.0.8.css" rel="stylesheet">
 ```
 2- Add Required JS File
 ```sh
