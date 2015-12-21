@@ -3,6 +3,8 @@ Visit and clone the repo
 `https://github.com/opentok/screensharing-extensions`   
 ****I already prepared for https://www.hemengorus.com  ****  
 `https://github.com/bahadirodevci/imonacloud-web/tree/master/HemenGorus%20ScreenSharing `  
+****I already prepared for http://localhost:8081/  ****  
+`https://github.com/bahadirodevci/imonacloud-web/tree/master/HemenGorus%20ScreenSharing%20Local `  
 Edit the contents of the manifest.json file. Be sure to change the name and author settings, and ensure that matches is set to your own domains only  
 In this case,  "https://www.hemengorus.com/*", "http://localhost:8081/*" etc..  
 * Website must be **https**  
