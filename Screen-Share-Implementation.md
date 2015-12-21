@@ -66,7 +66,7 @@ function getChromeScreenShareId(){
 ```
 
 ### Register ScreenSharing Id
-We put this line in video-conference-utils.
+We put this line in video-conference-utils.  
 // For Google Chrome only, register your extension by ID.  
 // You can find it at chrome://extensions once the extension is installed.  
 `OT.registerScreenSharingExtension('chrome', chromeExtensionId, 2);`
