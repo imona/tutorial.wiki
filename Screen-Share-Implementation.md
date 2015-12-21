@@ -1,4 +1,4 @@
-# Open Tok Screen Sharing
+# Preparing HemenGorus ScreenSharing Addon
 Visit and clone the repo  
 `https://github.com/opentok/screensharing-extensions`   
 ****I already prepared for https://www.hemengorus.com  ****  
