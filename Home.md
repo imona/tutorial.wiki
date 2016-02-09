@@ -10,7 +10,9 @@
   
 **Preparing HemenGorus ScreenSharing Addon**
 
-* [[Chrome Addon|Screen-Share-Implementation]]
+* [[Firefox Addon|Firefox-Addon-Screen-Share-Implementation]]
+
+* [[Chrome Addon|Chrome-Addon-Screen-Share-Implementation]]
   
 **APIs**
 
