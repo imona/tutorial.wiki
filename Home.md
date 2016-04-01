@@ -47,6 +47,7 @@
 * [[Field Usage: Openstreet Maps field|Usage-of-the-map-field]]
 * [[Field Usage: Rich Table API|Rich-Table-API-&-Examples]]  
 * [[Field usage: Streaming Client Components|Streaming-Client-Components]]  
+* [[How to use cache|caching-methods]] 
 * [[UI Service Methods|UI-Service-Methods]]
 
 **Report Generation**
