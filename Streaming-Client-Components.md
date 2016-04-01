@@ -39,3 +39,6 @@ In order to create the streaming button field that is click listener addable for
 `streamingButtonField.dataItem = "GARAN";`  
 `streamingButtonField.dataField = "ask";`  
 `streamingButtonField.color = "blue";`  
+
+To start subscribing to stream you should use this command:
+subscribeToStream(String dataGrid)
