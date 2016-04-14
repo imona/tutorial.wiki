@@ -55,9 +55,9 @@
 * [[Social Media Integration of Imona Applications|Social-Media-Integration-of-Imona-Applications]]
 
 **Uygulamalar**
-* [[Ticari Paket|Ticari-Paket]]
+* [[Ticari Paket|Ticari-Paket]]  
 **HemenGorus Widget Tutorial**
-* [[HemenGorus Widget|HemenGorus-Widget]]
+* [[HemenGorus Widget|HemenGorus-Widget]]  
 **Preparing HemenGorus ScreenSharing Addon**
 * [[Firefox Addon|Firefox-Addon-Screen-Share-Implementation]]
 * [[Chrome Addon|Chrome-Addon-Screen-Share-Implementation]]
