@@ -1,19 +1,5 @@
 **_Welcome to the ImonaCloud Tutorial Wiki!_**
 
-**Uygulamalar**
-
-* [[Ticari Paket|Ticari-Paket]]
-  
-**HemenGorus Widget Tutorial**
-
-* [[HemenGorus Widget|HemenGorus-Widget]]
-  
-**Preparing HemenGorus ScreenSharing Addon**
-
-* [[Firefox Addon|Firefox-Addon-Screen-Share-Implementation]]
-
-* [[Chrome Addon|Chrome-Addon-Screen-Share-Implementation]]
-  
 **APIs**
 
 * [[Backend Service Methods|Backend-Service-Methods]]
@@ -67,3 +53,11 @@
 
 * [[Adding a filter to the main table of an entity|Adding-a-filter-to-the-main-table-of-an-entity]]
 * [[Social Media Integration of Imona Applications|Social-Media-Integration-of-Imona-Applications]]
+
+**Uygulamalar**
+* [[Ticari Paket|Ticari-Paket]]
+**HemenGorus Widget Tutorial**
+* [[HemenGorus Widget|HemenGorus-Widget]]
+**Preparing HemenGorus ScreenSharing Addon**
+* [[Firefox Addon|Firefox-Addon-Screen-Share-Implementation]]
+* [[Chrome Addon|Chrome-Addon-Screen-Share-Implementation]]
