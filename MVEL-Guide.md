@@ -1,16 +1,4 @@
-{{header
- | title       = MVEL Language Guide
- | author      = 
- | translator  = 
- | section     = 
- | previous    = 
- | next        = 
- | year        = 2015
- | notes       = 
-}}
-
-
-          <h1>Language Guide for 2.0</h1>
+Language Guide for 2.0
 
 MVEL has largely been inspired by Java syntax, but has some fundamental differences aimed at making it more efficient as an expression language, such as operators that directly support collection, array and string matching, as well as regular expressions. MVEL is used to evaluate expressions written using Java syntax.
 
