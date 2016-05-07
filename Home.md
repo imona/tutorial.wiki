@@ -23,6 +23,7 @@
 **App Development**
 
 * [[MVEL-Guide|MVEL-Guide]]
+* [[HQL-Tutorial|HQL-Tutorial]]
 * [[How to: Common Functions|Creation-and-Usage-of-Common-Functions]]
 * [[How to: Fast Track|Fast-Track-Usage-&-Examples]]
 * [[How to: Hidden Attributes of Entity Records|Hidden-Attributes-of-Entity-Records-in-ImonaCloud-Platform]]
