@@ -1,4 +1,4 @@
-## add table item
+## Adding table item
 
 `   removeAllItems("tr_randevu_tablosu");
     var doktor = getComponent("tr_kullanici_tablosu").selectedItem;
@@ -30,3 +30,7 @@ foreach(saat:saatMap.entrySet()){
     saatData.map_value = saat.getValue();
     saatArray.add(saatData);
 }`
+
+## Setting a combobox
+
+`var appState1 = query("from randevu_durumu_list where key='gorusuldu'")[0];`  
