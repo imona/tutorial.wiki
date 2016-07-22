@@ -1,5 +1,5 @@
 ## Adding table item
-```
+```java
    removeAllItems("tr_randevu_tablosu");
     var doktor = getComponent("tr_kullanici_tablosu").selectedItem;
     if(doktor != null){   
@@ -7,14 +7,14 @@
             foreach(rand:tumRandevular){
                 addTableItem("tr_randevu_tablosu", rand);
             }
-}else{
-   warn("Choose Doctor","Doktor Seçin");
-}
+    }else{
+       warn("Choose Doctor","Doktor Seçin");
+    }
 ```
 
 ## Ordered List
 
-```
+```java
 var saatler =  query("from saat_list order by key asc");
 
 var saatMap = new java.util.HashMap();
@@ -49,11 +49,11 @@ var appState1 = query("from randevu_durumu_list where key='gorusuldu'")[0];
     .withUrlParameter("secret", secret)
     .withUrlParameter("response", response)
     .perform();
-  
+-----------------------------------------------------------------------
 var appointmentId = [convertToDouble(input.appointmentId).longValue()];
 var getAppointment = query("from randevu where id=?", appointmentId);
 var appointment = getAppointment[0];
-  
+-----------------------------------------------------------------------
 var status = new java.util.ArrayList();
 status = ["gorusuldu"]; 
 var appointmentStatus = query("from randevu_durumu_list where key=?", status);
@@ -66,4 +66,5 @@ hql = hql.substring(0, hql.lastIndexOf(andWord));
 var doktorlar = query(hql);
   
 totalCounts = query("select randevu_durumu.key, count(*)  from randevu where hasta_sec.eposta='" + input.eposta + "' group by randevu_durumu.key");
-    paket_list = query("from user_packages where hasta_sec.eposta='" + input.eposta + "'  and  DATE_FORMAT(paket_sec.duedate,'%Y-%m-%d') >= '"+formatDate("yyyy-MM-dd", today())+"' order by paket_sec.duedate desc ");`
+    paket_list = query("from user_packages where hasta_sec.eposta='" + input.eposta + "'  and  DATE_FORMAT(paket_sec.duedate,'%Y-%m-%d') >= '"+formatDate("yyyy-MM-dd", today())+"' order by paket_sec.duedate desc ");
+```
