@@ -38,8 +38,8 @@ foreach(saat:saatMap.entrySet()){
 
 ## Query
 
-`var secret = '6LepWQMTAAAAAGszBQjPHxrdEsctmGo0miRW4vWR';
-    var response = input.dogrulama;
+`var secret = '6LepWQMTAAAAAGszBQjPHxrdEsctmGo0miRW4vWR';  
+    var response = input.dogrulama;  
     recaptcha = callRestService("https://www.google.com/recaptcha/api/siteverify?secret={secret}&response={response}", "GET")
     .withUrlParameter("secret", secret)
     .withUrlParameter("response", response)
