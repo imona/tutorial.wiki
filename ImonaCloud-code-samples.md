@@ -10,3 +10,23 @@
 }else{
    warn("Choose Doctor","Doktor Seçin");
 }`
+
+Ordered List
+
+`var saatler =  query("from saat_list order by key asc");
+
+var saatMap = new java.util.HashMap();
+saatMap.put("key","value");
+foreach(saat:saatler){
+    saatMap.put(saat.key,saat.desc_english);
+}
+saatMap.remove("key");
+var saatArray = [];
+
+var result = new java.util.HashMap();
+foreach(saat:saatMap.entrySet()){
+    var saatData =  create("map");
+    saatData.map_key = saat.getKey();
+    saatData.map_value = saat.getValue();
+    saatArray.add(saatData);
+}`
