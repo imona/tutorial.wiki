@@ -57,14 +57,14 @@ var appointment = getAppointment[0];
 var status = new java.util.ArrayList();
 status = ["gorusuldu"]; 
 var appointmentStatus = query("from randevu_durumu_list where key=?", status);
-  
+-----------------------------------------------------------------------
 var andWord ="and";
 var hql = " from kullanici where kullanici_tipi.key='doktor' and";
 if (ad != null)
     hql +=  " ad like '" + ad + "%' " + andWord;
 hql = hql.substring(0, hql.lastIndexOf(andWord));
 var doktorlar = query(hql);
-  
+-----------------------------------------------------------------------
 totalCounts = query("select randevu_durumu.key, count(*)  from randevu where hasta_sec.eposta='" + input.eposta + "' group by randevu_durumu.key");
     paket_list = query("from user_packages where hasta_sec.eposta='" + input.eposta + "'  and  DATE_FORMAT(paket_sec.duedate,'%Y-%m-%d') >= '"+formatDate("yyyy-MM-dd", today())+"' order by paket_sec.duedate desc ");
 ```
