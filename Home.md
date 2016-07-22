@@ -37,6 +37,7 @@
 * [[Field usage: Streaming Client Components|Streaming-Client-Components]]  
 * [[How to use cache|caching-methods]] 
 * [[UI Service Methods|UI-Service-Methods]]
+* [[ImonaCloud Code Samples|ImonaCloud-code-samples]]
 
 **Report Generation**
 * [[How to configure Jasper Reports for report generation|JasperReports-Tutorial-Gold-Edition]]  
