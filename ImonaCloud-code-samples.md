@@ -70,7 +70,7 @@ totalCounts = query("select randevu_durumu.key, count(*)  from randevu where has
 ```
 
 ## Image List
-```
+```java
 var orgUrl = getOrgWebsiteUrl();
 orgUrl = orgUrl.substring(0,orgUrl.length()-1);
 var orgName = orgUrl.substring(orgUrl.lastIndexOf("/")+1);
@@ -93,7 +93,7 @@ function createImageUrl(doctor){
 ```
 
 ## Function ArrayList and Hashmap
-```
+```java
 function addAssociateToResponse(item){
     var assc = new java.util.HashMap();
     assc.put("uniqueName",item.unique_name);
