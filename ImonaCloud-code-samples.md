@@ -68,3 +68,47 @@ var doktorlar = query(hql);
 totalCounts = query("select randevu_durumu.key, count(*)  from randevu where hasta_sec.eposta='" + input.eposta + "' group by randevu_durumu.key");
     paket_list = query("from user_packages where hasta_sec.eposta='" + input.eposta + "'  and  DATE_FORMAT(paket_sec.duedate,'%Y-%m-%d') >= '"+formatDate("yyyy-MM-dd", today())+"' order by paket_sec.duedate desc ");
 ```
+
+## Image List
+```
+var orgUrl = getOrgWebsiteUrl();
+orgUrl = orgUrl.substring(0,orgUrl.length()-1);
+var orgName = orgUrl.substring(orgUrl.lastIndexOf("/")+1);
+
+var imgUrl = "https://www.imona.com/platform/rest/imageService/";
+imgUrl += orgName + "/drapp/kullanici/"+ doktor_sec.id +"/resim";
+
+
+kullanici -> entityname
+resim -> Term  Image type
+
+----------------------------------------
+-----------------------------------------
+
+function createImageUrl(doctor){
+    var imageUrl = getPlatformRestUrl() + "imageService/" + organization.name + "/drapp/kullanici/" + doctor.id + "/resim";
+    // "https:\/\/www.imona.com\/platform\/rest\/imageService\/doctororg\/drapp\/kullanici\/14\/resim",
+    return imageUrl;
+}
+```
+
+## Function ArrayList and Hashmap
+```
+function addAssociateToResponse(item){
+    var assc = new java.util.HashMap();
+    assc.put("uniqueName",item.unique_name);
+    assc.put("thumbnailUrl", item.thumbnail_url);
+
+    return assc;
+}
+
+var result = new java.util.HashMap();
+var allAssociates = query("from associates");
+var associateList = new java.util.ArrayList();
+result.put("associateList", associateList);
+foreach(resultItem : allAssociates){
+    associateList.add(addAssociateToResponse(resultItem));
+}
+return result;
+```
+
