@@ -112,3 +112,15 @@ foreach(resultItem : allAssociates){
 return result;
 ```
 
+## Load a form with existing record
+```java
+//write this in page load event. 
+//query the data
+var data = query("from script")[0];
+//then open the form with existing record
+openForm("script", data);]
+//then put the following code to a button on the page, it stores on to the same record
+save(current);
+tray("saved successfully!");
+```
+  
