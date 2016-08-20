@@ -1,3 +1,1 @@
-``` ```
-
-![GitHub Logo](/tutorial/image.png)
+![My Image](/tutorial/image.png)
