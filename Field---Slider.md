@@ -1,1 +1,1 @@
-![My Image](imona/tutorial/image.png)
+![My Image](https://raw.githubusercontent.com/imona/tutorial/master/image.png)
