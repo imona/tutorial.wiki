@@ -45,7 +45,7 @@ If a record that already exists is to be updated, id and imona_version propertie
   
 **Service URL:** /rest/data/{appShortName}/{entityName}?pageNum={pageNum}  
 **Method:** GET  
-**Sample:** https://www.imona.com/platform/rest/data/tstprj/customer?pageNum=1
+**Sample:** https://www.imona.com/platform/rest/data/tstprj/customer?pageNum=1  
 **Description:** Returns the records in DB that correspond to the specified entity as a list, ten records at a time. `pageNum` starts from 1. If a request that has a pageNum greater than the number of pages for the entity (numberOfRecords/10) is made, empty list is returned.  
 
 Response example:  
