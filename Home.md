@@ -40,7 +40,8 @@
 * [[How to use cache|caching-methods]] 
 
 **Screen Components**
-* [[Component Table|Component---Table]]
+* [[Field Table|Component---Table]]
+* [[Field---Slider|Field---Slider]]
 
 
 **Report Generation**
