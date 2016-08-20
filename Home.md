@@ -2,7 +2,6 @@
 
 **APIs**
 
-* [[Backend Service Methods|Backend-Service-Methods]]
 * [[Developing a REST service|Developing-a-REST-service]]
 * [[Appstore App API|Appstore-App-API]]
 * [[App Script API|App-Script-API]]
@@ -24,6 +23,9 @@
 
 * [[MVEL-Guide|MVEL-Guide]]
 * [[HQL-Tutorial|HQL-Tutorial]]
+* [[Backend Service Methods|Backend-Service-Methods]]
+* [[UI Service Methods|UI-Service-Methods]]
+* [[ImonaCloud Code Samples|ImonaCloud-code-samples]]
 * [[How to: Common Functions|Creation-and-Usage-of-Common-Functions]]
 * [[How to: Fast Track|Fast-Track-Usage-&-Examples]]
 * [[How to: Hidden Attributes of Entity Records|Hidden-Attributes-of-Entity-Records-in-ImonaCloud-Platform]]
@@ -36,8 +38,7 @@
 * [[Field Usage: Rich Table API|Rich-Table-API-&-Examples]]  
 * [[Field usage: Streaming Client Components|Streaming-Client-Components]]  
 * [[How to use cache|caching-methods]] 
-* [[UI Service Methods|UI-Service-Methods]]
-* [[ImonaCloud Code Samples|ImonaCloud-code-samples]]
+
 
 **Report Generation**
 * [[How to configure Jasper Reports for report generation|JasperReports-Tutorial-Gold-Edition]]  
