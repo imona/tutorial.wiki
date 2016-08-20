@@ -39,6 +39,9 @@
 * [[Field usage: Streaming Client Components|Streaming-Client-Components]]  
 * [[How to use cache|caching-methods]] 
 
+**Screen Components**
+* [[Component Table|Component---Table]]
+
 
 **Report Generation**
 * [[How to configure Jasper Reports for report generation|JasperReports-Tutorial-Gold-Edition]]  
