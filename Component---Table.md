@@ -1,15 +1,15 @@
-addTableItem(item)
-deleteSelectedItem()
-focus()
-height
-multiSelect
-readOnly
-refreshCurrentTable()
-remove()
-removeAll()
-removeColoumn("fieldName")
-required
-selectedItem
-value
-visible
-width
+* addTableItem(item)
+* deleteSelectedItem()
+* focus()
+* height
+* multiSelect
+* readOnly
+* refreshCurrentTable()
+* remove()
+* removeAll()
+* removeColoumn("fieldName")
+* required
+* selectedItem
+* value
+* visible
+* width
