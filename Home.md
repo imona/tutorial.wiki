@@ -40,6 +40,7 @@
 * [[Field: Slider|Field---Slider]]
 * [[Field: List/ListItem|List-typed-field-usage]]
 * [[Field: Radio Button Group|Usage-of-Radio-Button-Group]]
+* [[Field: Refresher|Component---Refresher]]
 * [[Field: Openstreet Maps field|Usage-of-the-map-field]]
 * [[Field: Rich Table API|Rich-Table-API-&-Examples]]  
 * [[Field: Streaming Client Components|Streaming-Client-Components]]  
