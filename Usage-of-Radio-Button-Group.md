@@ -17,3 +17,22 @@ Persistent Radio Button is a rendering type of Lists.
 ```javascript
 getComponent("radio").selectByKey = "tr";  
 ```
+## Other Feature
+* focus
+* height
+* readOnly
+* removeSelected()
+Removes selected item(s) from the field. Field can be permanent or transient. Remove operation works on UI level for embedded tables, doesn't effect database record. 
+
+Parameters:
+item - item to be removed 
+
+Example:
+getComponent("fieldName").removeSelected();
+
+
+* required
+* value
+* visible
+* width
+
