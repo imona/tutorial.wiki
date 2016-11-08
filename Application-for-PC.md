@@ -1,0 +1,13 @@
+# We must set up follow programs respective<br/>
+1. Chrome and postman addtion for post process<br/>[Download](https://www.google.com/intl/tr/chrome/browser/desktop/)
+2. Bandzip for open .zip/.rar<br/>[Download](https://www.bandisoft.com/bandizip/tr/)
+3. Foxit reader - for open pdf<br/>[Download](https://www.foxitsoftware.com/products/pdf-reader/)
+4. Jdk 1.8 for run java<br/>[Download](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
+5. Jre 1.8 for development java<br/>[Download](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
+6. Intellij idea for development java by ide<br/>[Download](https://www.jetbrains.com/idea/download/#section=windows)
+7. npp for open all code's text<br/>[Download](https://notepad-plus-plus.org/download/v7.2.html)
+8. Slack for connection among team<br/>[Download](https://slack.com/downloads/windows)
+9. Git for version control system<br/>[for detail information](http://yuxel.net/?module=my&id=11)
+10. Apache Tomcat for application server<br/>[Download](https://tomcat.apache.org/download-80.cgi)
+11. Apache Jmeter for testing<br/>[Download](http://jmeter.apache.org/download_jmeter.cgi)
+12. Ireport for report process <br/>[Download](http://community.jaspersoft.com/project/ireport-designer)
