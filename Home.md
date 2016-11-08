@@ -23,6 +23,7 @@
 
 * [[MVEL-Guide|MVEL-Guide]]
 * [[HQL-Tutorial|HQL-Tutorial]]
+* [[Application for PC-Guide|Application for PC]]
 * [[Backend Service Methods|Backend-Service-Methods]]
 * [[UI Service Methods|UI-Service-Methods]]
 * [[ImonaCloud Code Samples|ImonaCloud-code-samples]]
