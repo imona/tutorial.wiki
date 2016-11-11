@@ -37,6 +37,7 @@
 * [[How to use cache|caching-methods]] 
 
 **Screen Components**
+* [[Field: Combobox |Combobox]]
 * [[Field: Common Methods and Features|Other Components]]
 * [[Field: List/ListItem|List-typed-field-usage]]
 * [[Field: Openstreet Maps field|Usage-of-the-map-field]]
