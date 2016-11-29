@@ -15,9 +15,9 @@
 * width
 
 
-**How to refresh the content of a transient table**  
-`    getComponent("IMONA_TRANSIENT_TABLE1").removeAll();`
-    `var data = query("from filters where isdeleted = false");`
-    `foreach(item:data){`
-        `getComponent("IMONA_TRANSIENT_TABLE1").addTableItem(item);`
-    `}`
+**How to refresh the content of a transient table**    
+`    getComponent("IMONA_TRANSIENT_TABLE1").removeAll();`  
+    `var data = query("from filters where isdeleted = false");`  
+    `foreach(item:data){`  
+        `getComponent("IMONA_TRANSIENT_TABLE1").addTableItem(item);`  
+    `}`  
