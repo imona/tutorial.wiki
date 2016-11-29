@@ -1,4 +1,4 @@
-# We must set up follow programs respective<br/>
+# Set up the following applications respectively<br/>
 1. Chrome and postman addtion for post process<br/>[Download](https://www.google.com/intl/tr/chrome/browser/desktop/)
 2. Bandzip for open .zip/.rar<br/>[Download](https://www.bandisoft.com/bandizip/tr/)
 3. Foxit reader - for open pdf<br/>[Download](https://www.foxitsoftware.com/products/pdf-reader/)
