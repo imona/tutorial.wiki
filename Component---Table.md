@@ -21,3 +21,7 @@
     `foreach(item:data){`  
         `getComponent("IMONA_TRANSIENT_TABLE1").addTableItem(item);`  
     `}`  
+
+**How to delete an entity item from a transient table**    
+`var item = getComponent("IMONA_TRANSIENT_TABLE1").selectedItem;`  
+`entityUtils().deleteItem(item);`  
