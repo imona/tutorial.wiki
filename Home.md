@@ -23,7 +23,7 @@
 
 * [[MVEL-Guide|MVEL-Guide]]
 * [[HQL-Tutorial|HQL-Tutorial]]
-* [[Application for PC-Guide|Application for PC]]
+* [[Tools required for a developer|Tools-Setup-for-an-ImonaCloud-developer]]
 * [[Backend Service Methods|Backend-Service-Methods]]
 * [[Form Parameters|Form-Parameters]]
 * [[UI Service Methods|UI-Service-Methods]]
