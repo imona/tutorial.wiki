@@ -23,7 +23,7 @@
 
 * [[MVEL-Guide|MVEL-Guide]]
 * [[HQL-Tutorial|HQL-Tutorial]]
-* [[Tools required for a developer|Tools-required-for-a-developer]]
+* [[Tools required for a developer|Tools-required-for-a-platform-Java-developer]]
 * [[Backend Service Methods|Backend-Service-Methods]]
 * [[Form Parameters|Form-Parameters]]
 * [[UI Service Methods|UI-Service-Methods]]
