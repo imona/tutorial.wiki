@@ -16,6 +16,12 @@ item - item to be added
 languages - array of item's natural languages. 
 
 
+`var firma_listesi = query("from account");`  
+`foreach(item : firma_listesi)`  
+`{`  
+    `getComponent("combobox_firmalar").addItem(item.account_tax_number, [item.account_name + "-"+item.account_tax_number, item.account_name+"-"+item.account_tax_number]);`  
+`}`  
+
 Example: addItem(item, ["name","isim"]);
 
 * captionForSelectedItem
