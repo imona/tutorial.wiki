@@ -54,6 +54,9 @@ Example: getComponent("combobox").removeSelected();
 
 * required: Require the target component as mandatory or optional
 * selectedItem: Selects the clicked item
+* setValueRendered(String mvel): İf you want you can custom value <br />
+  Example : getComponent("combobox").setValueRendered("id+ \" :  \"  +id"); 
+
 * value: Set/Get value the target component
 * visible: Sets the target component as visible or invisible
 * width: Sets width on the target component.
