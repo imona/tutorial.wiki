@@ -50,7 +50,7 @@
 * [[Field: Table|Component---Table]]
 
 **Report Generation**
-* [[How to configure Jasper Reports for report generation|JasperReports-Tutorial-Gold-Edition]]  
+* [[How to configure Jasper Reports for report generation|How-to-configure-Jasper-Reports-for-report-generation]]  
 * [[Field Usage: How to use file field to generate Jasper Reports|Usage-of-the-file-field-to-generate-Jasper-Reports]]
 * [[How to generate table in JasperReports|How to generate table in JasperReports]]  
 
