@@ -48,6 +48,7 @@
 * [[Field: Slider|Field---Slider]]
 * [[Field: Streaming Client Components|Streaming-Client-Components]]  
 * [[Field: Table|Component---Table]]
+* [[Chart Components|Chart-Components]]
 
 **Report Generation**
 * [[How to configure Jasper Reports for report generation|How-to-configure-Jasper-Reports-for-report-generation]]  
