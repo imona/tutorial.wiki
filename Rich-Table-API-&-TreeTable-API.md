@@ -93,8 +93,10 @@ function sell() {
 }
 ```
 
+# TreeTable
+In order to use TreeTable, Drag **TreeTable Component** from Toolbox to layout.
 
-# TreeTable Methods
+##  TreeTable Methods
 
 You can use RichTable methods **except createRow**.
 To create row following method is used
