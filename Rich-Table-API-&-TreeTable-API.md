@@ -92,3 +92,34 @@ function sell() {
     info("Sell of \"" + cellValue + "\" successful!", "\"" + cellValue + "\" satış işlemi başarılı!");
 }
 ```
+
+
+# TreeTable Methods
+
+You can use RichTable methods **except createRow**.
+To create row following method is used
+
+**- createTreeRow(String id, String parentId, List<Cell> cells)** .
+
+To make a parent / child row relation, leave parentId as empty String for parentRow
+```javascript
+ var row1 = createTreeRow("parentRow", "", parentCells);
+ var row2 = createTreeRow("childRow", "parentRow", childCells);
+```
+
+## TreeTable Example
+
+```javascript
+ var treeTable = getComponent("tree_table");
+ treeTable.clearRows();
+
+ var parentNameCell = createTextCell("Parent");
+ var childNameCell = createTextCell("Child");
+
+ var parentCells = {parentNameCell};
+ var childCells = {childNameCell};
+ var row1 = createTreeRow("parentRow", "", parentCells);
+ var row2 = createTreeRow("childRow", "parentRow", childCells);
+ treeTable.addRow(row1);
+ treeTable.addRow(row2);
+```
