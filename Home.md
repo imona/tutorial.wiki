@@ -43,7 +43,7 @@
 * [[Field: List/ListItem|List-typed-field-usage]]
 * [[Field: Openstreet Maps field|Usage-of-the-map-field]]
 * [[Field: Radio Button Group|Usage-of-Radio-Button-Group]]
-* [[Field: Rich Table API|Rich-Table-API-&-Examples]]  
+* [[Field: RichTable API & TreeTable API|Rich-Table-API-&-TreeTable-API]]  
 * [[Field: Refresher|Component---Refresher]]
 * [[Field: Slider|Field---Slider]]
 * [[Field: Streaming Client Components|Streaming-Client-Components]]  
