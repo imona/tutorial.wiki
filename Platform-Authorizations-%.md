@@ -27,6 +27,14 @@ Editing an application is only possible if the application **is not downloaded f
 - **manage** : Ability needed to make manage button available to the user.
 - **orgOptions** : Ability needed to make organization options button available to the user.
 
+## Defined Platform Packages in master DB
+
+- **Developer Package Authorizations**
+![asdf](https://github.com/bahadirodevci/imonacloud/blob/development/imona-explorer/src/main/webapp/VAADIN/themes/imona_custom/screenshots/wiki-developer_package.png)
+
+- **Kobi Package Authorizations**
+![asdf](https://github.com/bahadirodevci/imonacloud/blob/development/imona-explorer/src/main/webapp/VAADIN/themes/imona_custom/screenshots/wiki-kobi_package.png)
+
 ## 2 - Data Restrictions
 
 ### a - Applications
