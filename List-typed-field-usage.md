@@ -32,4 +32,4 @@ Querying an enity with List on it;
 
 
 Setting value of List item :
-     obj.list_item_filed = entityUtils().query("from list_name where key = 'key1'" ).get(0);
+    ` obj.list_item_filed = entityUtils().query("from list_name where key = 'key1'" ).get(0);`
