@@ -28,3 +28,8 @@ Caption of a List item can be retrieved by invoking `captionForListItem` method:
 Querying an enity with List on it;  
 
     var listofitems = "from entityname e where e.listtypefield.key = " + filtercode;  
+
+
+
+Setting value of List item :
+     obj.list_item_filed = entityUtils().query("from list_name where key = 'key1'" ).get(0);
