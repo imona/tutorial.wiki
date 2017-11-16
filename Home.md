@@ -36,6 +36,7 @@
 * [[How to: Filtering Query Results|Filtering-Query-Results]]
 
 * [[How to use cache|caching-methods]] 
+* [[How to use Global Variables|How-to-use-Global-Variables]] 
 
 **Screen Components**
 * [[Field: Combobox |Combobox]]
