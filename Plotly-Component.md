@@ -98,3 +98,29 @@ getComponent("IMONA_PLOTLY_VIEWER_FIELD3").displayChart(layout, data);
 
 
 
+
+### 5. Scatter-Plot Chart
+**Prepare Data Object**
+
+-Component Sample : https://plot.ly/javascript/line-and-scatter/
+
+-Attributes  documentation reference : https://plot.ly/javascript/reference/#scatter
+```javascript
+
+var xList1 = ["2016-02-20","2016-02-21","2016-02-22","2016-02-22","2016-02-23","2016-02-24","2016-02-25" ];
+var yList1 = ["6425.014","6425.014","6425.014","6597.014","6754.913","6797.985","6660.634","6755.643","6755.643" ];
+
+var xList2 = ["2015-01-14","2015-01-15","2015-01-16","2015-01-17","2015-01-18","2015-01-19","2015-01-20","2015-01-21" ];
+
+var yList2 = ["4420.584","4406.848","4421.115","4421.115","4421.115","4412.351","4417.060","4449.494","4463.166","4472.916","4472.916","4472.916"];
+
+
+var data = getComponent("IMONA_PLOTLY_VIEWER_FIELD2").retrieveScatterBuilder()
+.addToDataList("markers", "Fon Tavsiye Gelisimi", xList1, yList1)
+.addToDataList("lines", "Mevcut Dagilim Gelisimi", xList2, yList2);
+
+getComponent("IMONA_PLOTLY_VIEWER_FIELD2").displayChart(layout, data);
+```
+
+
+
