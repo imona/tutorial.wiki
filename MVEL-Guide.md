@@ -41,7 +41,7 @@ MVEL can even be used for evaluating a boolean expression:
 user.name == 'John Doe'
 </pre></div></div>
 
-Like Java, MVEL supports the full gambit of operator precedence rules, including the ability to use bracketing to control execution order.<br class="atl-forced-newline"><br>
+Like Java, MVEL supports the full gamut of operator precedence rules, including the ability to use bracketing to control execution order.<br class="atl-forced-newline"><br>
 
 <div class="code panel pdl" style="border-width: 1px;"><div class="codeContent panelContent pdl">
 <pre>
