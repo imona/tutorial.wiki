@@ -495,6 +495,11 @@ You can even perform nested operations.  Imagine instead, that the User object h
 <div class="code panel pdl" style="border-width: 1px;"><div class="codeContent panelContent pdl">
 <pre>familyMembers = (name in (familyMembers in users));</pre></div></div>
 
+If you want to pass the object in the collection to a function, or use a property that clashes with another variable name, you can use <code>$</code> to refer to that object.
+
+<div class="code panel pdl" style="border-width: 1px;"><div class="codeContent panelContent pdl">
+<pre>typeAndPermissionList = ($.type + ", " + getPermission($) in users);</pre></div></div>
+
 <h2 id="Assignments">Assignments</h2>
 
 MVEL allows you assign variable in your expression, either for extraction from the runtime, or for use inside the expression.
