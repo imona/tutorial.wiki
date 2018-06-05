@@ -1,0 +1,5 @@
+<b>1- aiUtils().buildAndSaveLinearRegWekaClassifier(Collection dataObj, ArrayList nameOfAttributes, String listOfAttributesWithLag, String description)</b><br>Creates machine learning model.<br><br><b>Parameters:</b><br> dataObj - training set<br>nameOfAttributes - attribute names<br>listOfAttributesWithLag - preprocessing<br>description - model description.<br><b>Returns:</b><br> Instance from WekaBuildClassifierResult class contains two properties : 1-Long modelId;2- double correlationCoef.<br><br>
+
+<b>2- aiUtils().wekaClassifyInput(Long modelId, ArrayList<Double> input)</b><br>classifies input based on already trained model.<br><br><b>Parameters:</b><br> modelId - id of model from imona_weka_model table<br>input - ArrayList<Double> represent the input.<br><b>Returns:</b><br> Double value represents the classification result.<br><br> 
+
+<b>3- aiUtils().getWekaModel(Long modelId)</b><br>returns WekaLinearClassifier object from imona_weka_model table.<br><br><b>Parameters:</b><br> modelId - id of model from imona_weka_model table<br>
