@@ -57,3 +57,11 @@
     `debugUtils().debug(result.classifier);`<br>
     `debugUtils().debug(result.resultDescription);`<br>
     `debugUtils().debug(result.resultCode); // 0 : false - 1 : true `<br><br>
+
+
+2- <b>Classify your new input : </b> <br>
+  ` var inputParams = entityUtils().create("model_input_entity");`<br>
+   `inputParams.x = 5.0; `<br>
+   `inputParams.z = -2.0;`<br>
+   `var myClass=  aiUtils().wekaClassifyInput(Long.valueOf(1), inputParams);   `<br>
+   `debugUtils().debug(myClass);`<br>
