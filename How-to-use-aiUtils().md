@@ -32,6 +32,14 @@
 `------------------------------------------------------------------------------`<br>
 4- <b>wekaGetClassifier(Long modelId)</b><br>returns WekaClassifier object from imona_weka_model table.<br><br><b>Parameters:</b><br> modelId - id of model from imona_weka_model table.<br><b>Returns:</b><br> Instance of WekaClassifier class.<br><br>
 
-`-------------------------------------------Code Sample-----------------------------------`<br>
+`-------------------------------------------MVEL Script Sample-----------------------------------`<br>
 
-1- 
+1- **Build your training data-set :** <br>
+  `  var s = nil;`<br>
+    `for(i = 0 ; i < 100 ; i = i + 1){`<br>
+    `trainSetObj = entityUtils().create("train_set");`<br>
+    `trainSetObj.x = Math.random();`<br>
+    `trainSetObj.z = Math.random();`<br>
+    `trainSetObj.y = (2 * (trainSetObj.x) + 3 * (trainSetObj.z)) - 2;`<br>
+    `entityUtils().save(trainSetObj);`<br>
+    `}`<br>
