@@ -32,7 +32,7 @@
 `------------------------------------------------------------------------------`<br>
 4- <b>wekaGetClassifier(Long modelId)</b><br>returns WekaClassifier object from imona_weka_model table.<br><br><b>Parameters:</b><br> modelId - id of model from imona_weka_model table.<br><b>Returns:</b><br> Instance of WekaClassifier class.<br><br>
 
-`-------------------------------------------MVEL Script Sample-----------------------------------`<br>
+`------------------------------MVEL Script Sample-------------------------`<br>
 
 1- **Build your training data-set :** <br>
   `  var trainSetObj  = nil;`<br>
@@ -42,4 +42,18 @@
     `trainSetObj.z = Math.random();`<br>
     `trainSetObj.y = (2 * (trainSetObj.x) + 3 * (trainSetObj.z)) - 2;`<br>
     `entityUtils().save(trainSetObj);`<br>
-    `}`<br>
+    `}`<br><br>
+
+2- **Build you Machine-Learning Model : ** <br>
+
+   ` var sql = "select x, z, y from train_set";`<br>
+    `var optionString =  "weka.classifiers.functions.LinearRegression -S 0 -R 1.0E-8 -num-decimal-places 8";;`<br>
+    `var preprocessArray = {};`<br>
+    `var trainDataSizePercent = 0.66;`<br>
+    `var randSeed = 0;`<br>
+    `var descriptionKey = "model_key_desc"; `<br>
+    `var result = aiUtils().buildAndSaveClassificationModel(sql, optionString, preprocessArray, trainDataSizePercent, randSeed, descriptionKey);`<br>
+    `debugUtils().debug(result.modelId);`<br>
+    `debugUtils().debug(result.classifier);`<br>
+    `debugUtils().debug(result.resultDescription);`<br>
+    `debugUtils().debug(result.resultCode); // 0 : false - 1 : true `<br><br>
