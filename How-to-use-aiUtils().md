@@ -64,4 +64,12 @@
    `inputParams.x = 5.0; `<br>
    `inputParams.z = -2.0;`<br>
    `var myClass=  aiUtils().wekaClassifyInput(Long.valueOf(1), inputParams);   `<br>
-   `debugUtils().debug(myClass);`<br>
+   `debugUtils().debug(myClass);`<br><br>
+
+3- <b>Retrieve your Model object : </b> <br>
+   ` var wekaClass = aiUtils().wekaGetClassifier(Long.valueOf(1));   `<br>
+    `var myModel = (weka.classifiers.functions.LinearRegression)wekaClass.getModel();`<br>
+    `var coefficients= wekaClass.coefficients();`<br>
+    `for(c : coefficients){ `<br>
+      `debugUtils().debug(c);`<br>
+    `}`<br>
