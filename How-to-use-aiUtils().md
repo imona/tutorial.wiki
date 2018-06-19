@@ -34,7 +34,7 @@
 
 `------------------------------MVEL Script Sample-------------------------`<br>
 
-1- **Build your training data-set :** <br>
+1- <b>Build your training data-set :</b> <br>
   `  var trainSetObj  = nil;`<br>
     `for(i = 0 ; i < 100 ; i = i + 1){`<br>
     `trainSetObj = entityUtils().create("train_set");`<br>
@@ -44,10 +44,10 @@
     `entityUtils().save(trainSetObj);`<br>
     `}`<br><br>
 
-2- **Build you Machine-Learning Model : ** <br>
+2- <b>Build you Machine-Learning Model : </b> <br>
 
    ` var sql = "select x, z, y from train_set";`<br>
-    `var optionString =  "weka.classifiers.functions.LinearRegression -S 0 -R 1.0E-8 -num-decimal-places 8";;`<br>
+    `var optionString =  "weka.classifiers.functions.LinearRegression -S 0 -R 1.0E-8 -num-decimal-places 8";`<br>
     `var preprocessArray = {};`<br>
     `var trainDataSizePercent = 0.66;`<br>
     `var randSeed = 0;`<br>
