@@ -8,19 +8,19 @@
   
 `}`
 <br><br>
-`public class WekaClassifier implements Serializable{`
-    `private Classifier model;`
-    `private weka.classifiers.Evaluation evaluation;`
-    `private String message;`
-    `private int totalNumberOfInstances;`
-    `private int numberOfTrainInstances;`
-    `private int numberOfTestInstances;`
-    `private int numberOfAttributes;`
-    `private double trainDataSizePercent;`
-    `private int seed;`
-    `private ArrayList<Attribute> attributes;`
-    `private Instances sampleInstances;`
-   `//getter methods ...`
+`public class WekaClassifier implements Serializable{`<br>
+    `private Classifier model;`<br>
+    `private weka.classifiers.Evaluation evaluation;`<br>
+    `private String message;`<br>
+    `private int totalNumberOfInstances;`<br>
+    `private int numberOfTrainInstances;`<br>
+    `private int numberOfTestInstances;`<br>
+    `private int numberOfAttributes;`<br>
+    `private double trainDataSizePercent;`<br>
+    `private int seed;`<br>
+    `private ArrayList<Attribute> attributes;`<br>
+    `private Instances sampleInstances;`<br>
+   `//getter methods ...`<br>
 `}`
 <br><br>
 
