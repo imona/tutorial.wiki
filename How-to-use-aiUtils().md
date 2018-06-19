@@ -23,13 +23,15 @@
    `//getter methods ...`<br>
 `}`
 <br><br>
-`------------------------------------------------------------------------------`
+`------------------------------------------------------------------------------`<br>
 2- <b>wekaClassifyInput(Long modelId, Object bean)</b><br>Classifies input based on already trained model.<br><br><b>Parameters:</b><br> modelId - id of the model saved in imona_weka_model table.<br>bean - represents an entity containing the input parameters in its fields.<br><b>Returns:</b><br> Double value represents the classification result.<br><br>
 
-`------------------------------------------------------------------------------`
+`------------------------------------------------------------------------------`<br>
 3- <b>wekaGetDistributionForInput(Long modelId, Object bean)</b><br>Returns distribution based on already trained model.<br><br><b>Parameters:</b><br> modelId - id of the model saved in imona_weka_model table.<br>bean - represents an entity containing the input parameters in its fields.<br><b>Returns:</b><br> Double value represents the distribution result.<br><br>
 
-`------------------------------------------------------------------------------`
+`------------------------------------------------------------------------------`<br>
 4- <b>wekaGetClassifier(Long modelId)</b><br>returns WekaClassifier object from imona_weka_model table.<br><br><b>Parameters:</b><br> modelId - id of model from imona_weka_model table.<br><b>Returns:</b><br> Instance of WekaClassifier class.<br><br>
 
-`-------------------------------------------Code Sample-----------------------------------`
+`-------------------------------------------Code Sample-----------------------------------`<br>
+
+1- 
