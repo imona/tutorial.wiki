@@ -1,4 +1,4 @@
-<b>buildAndSaveClassificationModel(String sql, String optionString, String[] preprocessArray, double trainDataSizePercent, int randSeed, String descriptionKey)</b><br>Creates machine learning model and saves it to imona_weka_model table.<br><br><b>Parameters:</b><br> sql - Native query to get training dataset from Org database.<br>optionString - weka options string describes the algorithm and its parameters.<br>preprocessArray - preprocessing array<br>description - unique key description for the model.<br><b>Returns:</b><br> Instance from WekaBuildClassifierResult class.<br>
+*<b>buildAndSaveClassificationModel(String sql, String optionString, String[] preprocessArray, double trainDataSizePercent, int randSeed, String descriptionKey)</b><br>Creates machine learning model and saves it to imona_weka_model table.<br><br><b>Parameters:</b><br> sql - Native query to get training dataset from Org database.<br>optionString - weka options string describes the algorithm and its parameters.<br>preprocessArray - preprocessing array<br>description - unique key description for the model.<br><b>Returns:</b><br> Instance from WekaBuildClassifierResult class.<br>
 `public class WekaBuildClassifierResult {`<br>
     `private Long modelId;`<br>
     `private WekaClassifier classifier;`<br>
@@ -24,7 +24,7 @@
 `}`
 <br><br>
 `------------------------------------------------------------------------------`
-<b>wekaClassifyInput(Long modelId, Object bean)</b><br>Classifies input based on already trained model.<br><br><b>Parameters:</b><br> modelId - id of the model saved in imona_weka_model table.<br>bean - represents an entity containing the input parameters in its fields.<br><b>Returns:</b><br> Double value represents the classification result.<br><br>
+*<b>wekaClassifyInput(Long modelId, Object bean)</b><br>Classifies input based on already trained model.<br><br><b>Parameters:</b><br> modelId - id of the model saved in imona_weka_model table.<br>bean - represents an entity containing the input parameters in its fields.<br><b>Returns:</b><br> Double value represents the classification result.<br><br>
 
 `------------------------------------------------------------------------------`
 <b>wekaGetDistributionForInput(Long modelId, Object bean)</b><br>Returns distribution based on already trained model.<br><br><b>Parameters:</b><br> modelId - id of the model saved in imona_weka_model table.<br>bean - represents an entity containing the input parameters in its fields.<br><b>Returns:</b><br> Double value represents the distribution result.<br><br>
