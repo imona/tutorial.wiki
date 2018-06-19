@@ -4,7 +4,8 @@
     `private WekaClassifier classifier;`<br>
     `private String resultDescription;`<br>
     `private Integer resultCode;`<br>
-
+     //getter methods ... 
+  
 `}`
 <br><br>
 
