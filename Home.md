@@ -29,7 +29,7 @@
 * [[UI Service Methods|UI-Service-Methods]]
 * [[ImonaCloud Code Samples|ImonaCloud-code-samples]]
 * [[How to: Common Functions|Creation-and-Usage-of-Common-Functions]]
-* [[How to: Fast Track|Fast-Track-Usage-&-Examples]]
+* [[How to: Fast Track|How-to:-Fast-Track]]
 * [[How to: Hidden Attributes of Entity Records|Hidden-Attributes-of-Entity-Records-in-ImonaCloud-Platform]]
 * [[How to: RESTful web service calls|How-to-make-RESTful-web-service-calls]]  
 * [[How to: File download via REST|File-download-via-REST]]  
