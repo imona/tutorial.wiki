@@ -18,8 +18,8 @@ Rich Table is type of a transient field that can be added to the screen. It can 
 **- insertRow(int index, Row row)** Inserts the given row object to the rich to the given index. Index starts from zero (0). The cell count in the row should match the column count of the table.  
 **- addRow(Row row)** Adds the given row to the rich  to the end. The cell count in the row should match the column count of the table.  
 **- getRow(String id)** Returns the row with the given id from the rich if it exists. Returns `null` if a row with the given id is not found.  
-**- removeRowById(String id)** Removes the row from the rich with the given id if it exists.  
-**- removeRowByIndex(int index)** Removes the row from the rich with the given index if it exists. Index starts from zero (0).  
+**- removeRow(String id)** Removes the row from the rich with the given id if it exists.  
+**- removeRow(int index)** Removes the row from the rich with the given index if it exists. Index starts from zero (0).  
 **refresh()** Refreshes the rich table.
 
 ## Example
