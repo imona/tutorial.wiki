@@ -181,6 +181,16 @@ One important facet about inline arrays to understand is their special ability t
 
 In this case, MVEL will see that the target method accepts an <strong>int[]</strong> and automatically type the array as such.
 
+<h3 id="InlineList,MapsandArrays-ArrayTesting">Test value presence in an Array</h3>
+
+The <strong>contains</strong> operator tests for the presence of a value in a List, Array, Collection or Map.
+
+<div class="code panel pdl" style="border-width: 1px;"><div class="codeContent panelContent pdl">
+<pre>{"Jim", "Bob", "Smith"} contains something.someProperty</pre></div></div>
+
+<div class="code panel pdl" style="border-width: 1px;"><div class="codeContent panelContent pdl">
+<pre>!(["Jim", "Bob", "Smith"] contains something.someProperty)</pre></div></div>
+
 <h2 id="PropertyNavigation">Property Navigation</h2>
 
 MVEL property navigation follows well-established conventions found in other bean property expressions found in other languages such as Groovy, OGNL, EL, etc.
