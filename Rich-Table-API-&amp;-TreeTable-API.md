@@ -42,3 +42,9 @@ function populateThemeMarketPage(){
         
     }
 }
+
+Short way of creating a rich table  
+
+    getComponent("action_table").addColumn(createColumn("action_id", "ID", "ID", "TEXT"));
+    getComponent("action_table").addColumn(createColumn("action_name", "Action", "Aksiyon", "TEXT"));
+    getComponent("action_table").addColumn(createColumn("action_date", "Date", "Tarih", "TEXT"));
