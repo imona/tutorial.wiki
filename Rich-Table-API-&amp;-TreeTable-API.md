@@ -45,6 +45,6 @@ function populateThemeMarketPage(){
 
 Short way of creating a rich table  
 
-    getComponent("action_table").addColumn(createColumn("action_id", "ID", "ID", "TEXT"));
-    getComponent("action_table").addColumn(createColumn("action_name", "Action", "Aksiyon", "TEXT"));
-    getComponent("action_table").addColumn(createColumn("action_date", "Date", "Tarih", "TEXT"));
+getComponent("stats_table").addColumn(createColumn("key_id", "KEY", "KEY", "TEXT"));
+getComponent("stats_table").addColumn(createColumn("value_id", "VALUE", "VALUE", "TEXT"));
+getComponent("stats_table").addRow(createRow("row1", {createTextCell("key"),createTextCell("value")}));
