@@ -1,4 +1,3 @@
-function populateThemeMarketPage(){
     var table = getComponent("tr_theme_table");
     table.clearRows();
     table.clearColumns();
@@ -40,10 +39,9 @@ function populateThemeMarketPage(){
         var row = createRow("row" + theme.id, cells);
         table.addRow(row);
     }
-}
-> 
+
+
 Short way of creating a rich table  
 getComponent("stats_table").addColumn(createColumn("key_id", "KEY", "KEY", "TEXT"));
 getComponent("stats_table").addColumn(createColumn("value_id", "VALUE", "VALUE", "TEXT"));
 getComponent("stats_table").addRow(createRow("row1", {createTextCell("key"),createTextCell("value")}));
-> 
