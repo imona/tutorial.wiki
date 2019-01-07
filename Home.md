@@ -63,7 +63,7 @@
 **Authorization**
 
 * [[Approval Mechanism and using it programmatically|Approval-Mechanism-and-using-it-programmatically]]
-* [[Platform Authorizations & Packages|Platform-Authorizations-&-Packages]]
+* [[Platform Authorizations & Packages|Platform-Authorizations-And-Packages]]
  
 **Platform Settings**
 
