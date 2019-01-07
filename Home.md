@@ -30,7 +30,7 @@
 * [[ImonaCloud Code Samples|ImonaCloud-code-samples]]
 * [[How to: Common Functions|Creation-and-Usage-of-Common-Functions]]
 * [[How to: Fast Track|How-to:-Fast-Track]]
-* [[How to: Hidden Attributes of Entity Records|Hidden-Attributes-of-Entity-Records-in-ImonaCloud-Platform]]
+* [[How to: Hidden Attributes of Entity Records|System-Attributes-of-Entity-Records-in-ImonaCloud-Platform]]
 * [[How to: RESTful web service calls|How-to-make-RESTful-web-service-calls]]  
 * [[How to: File download via REST|File-download-via-REST]]  
 * [[How to: Filtering Query Results|Filtering-Query-Results]]
