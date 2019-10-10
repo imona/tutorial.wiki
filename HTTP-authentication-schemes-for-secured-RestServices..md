@@ -1,4 +1,4 @@
-# The Case : 
+# Use-Case : 
 Your platform-app has a secured rest-service and you want to specify the authentication scheme for it.   
 
 # Step1 : 
