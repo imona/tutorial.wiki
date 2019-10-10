@@ -29,8 +29,8 @@ INSERT INTO [imona_property] VALUES ('ldap.user.search.filter', '(uid={0})', 0, 
 ```  
  
 ## Scheme-3- 3rd Party Rest service authentication (HTTP Method Must Be POST) :  
-Exeute the next SQL statements in **organization-database** :  
-If you dont understand this documentation please check the back-end class : com.imona.rest.authenticator.RestAuthenticator  
+-If you dont understand this documentation please check the back-end class : com.imona.rest.authenticator.RestAuthenticator .  
+-Exeute the next SQL statements in **organization-database** :  
  ```javascript 
 INSERT INTO [imona_property] VALUES ('ldap.is.enabled', 'false', 0, NULL); //Value Should be 'false'.
 INSERT INTO [imona_property] VALUES ('secured.rest.authentication.mode', 'rest', 0, NULL);  // Value should be 'rest'.
